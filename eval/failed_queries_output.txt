@@ -1,0 +1,3216 @@
+========== FAILED QUERY INSPECTION ==========
+Evaluation examples: 20
+ChromaDB chunks: 510
+Candidate pool: 20
+
+
+Processing question 1/20...
+
+==========================================================================================
+QUESTION
+What technique does EIVEN introduce to reduce model confusion between similar attribute values?
+
+EXPECTED ANSWER
+Learning-by-Comparison
+
+REFERENCE PAPER
+EIVEN: Efficient Implicit Attribute Value Extraction using Multimodal LLM
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2404.08886v1']
+
+REFERENCE CHUNK IDS
+['2404.08886v1_12']
+
+REFERENCE CONTEXT
+In e-commerce, accurately extracting product attribute values from multimodal data is crucial for improving user experience and operational efficiency of retailers. However, previous approaches to multimodal attribute value extraction often struggle with implicit attribute values embedded in images or text, rely heavily on extensive labeled data, and can easily confuse similar attribute values. To address these issues, we introduce EIVEN, a data- and parameter-efficient generative framework that pioneers the use of multimodal LLM for implicit attribute value extraction. EIVEN leverages the rich inherent knowledge of a pre-trained LLM and vision encoder to reduce reliance on labeled data. We ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2404.08886v1_12
+Chunk index: 12
+Title: EIVEN: Efficient Implicit Attribute Value Extraction using Multimodal LLM
+Text: In e-commerce, accurately extracting product attribute values from multimodal data is crucial for improving user experience and operational efficiency of retailers. However, previous approaches to multimodal attribute value extraction often struggle with implicit attribute values embedded in images or text, rely heavily on extensive labeled data, a...
+
+Reference context matches indexed chunk(s): ['2404.08886v1_12']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2404.08886v1_12
+Distance: 0.1986
+Title: EIVEN: Efficient Implicit Attribute Value Extraction using Multimodal LLM
+Text: In e-commerce, accurately extracting product attribute values from multimodal data is crucial for improving user experience and operational efficiency of retailers. However, previo...
+
+#02
+Chunk ID: 2404.15592v2_54
+Distance: 0.2844
+Title: ImplicitAVE: An Open-Source Dataset and Multimodal LLMs Benchmark for Implicit Attribute Value Extraction
+Text: Existing datasets for attribute value extraction (AVE) predominantly focus on explicit attribute values while neglecting the implicit ones, lack product images, are often not publi...
+
+#03
+Chunk ID: 2510.26038v1_332
+Distance: 0.2902
+Title: Do Students Debias Like Teachers? On the Distillability of Bias Mitigation Methods
+Text: Knowledge distillation (KD) is an effective method for model compression and transferring knowledge between models. However, its effect on model's robustness against spurious corre...
+
+#04
+Chunk ID: 2203.17081v1_175
+Distance: 0.3011
+Title: Interpretation of Black Box NLP Models: A Survey
+Text: An increasing number of machine learning models have been deployed in domains with high stakes such as finance and healthcare. Despite their superior performances, many models are ...
+
+#05
+Chunk ID: 2408.07666v5_430
+Distance: 0.3033
+Title: Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities
+Text: Model merging is an efficient empowerment technique in the machine learning community that does not require the collection of raw training data and does not require expensive compu...
+
+#06
+Chunk ID: 2303.16133v2_116
+Distance: 0.3037
+Title: Exposing and Addressing Cross-Task Inconsistency in Unified Vision-Language Models
+Text: As general purpose vision models get increasingly effective at a wide set of tasks, it is imperative that they be consistent across the tasks they support. Inconsistent AI models a...
+
+#07
+Chunk ID: 2104.04907v2_215
+Distance: 0.3064
+Title: Disentangled Contrastive Learning for Learning Robust Textual Representations
+Text: Although the self-supervised pre-training of transformer models has resulted in the revolutionizing of natural language processing (NLP) applications and the achievement of state-o...
+
+#08
+Chunk ID: 2405.16406v4_391
+Distance: 0.3065
+Title: SpinQuant: LLM quantization with learned rotations
+Text: Post-training quantization (PTQ) techniques applied to weights, activations, and the KV cache greatly reduce memory usage, latency, and power consumption of Large Language Models (...
+
+#09
+Chunk ID: 1904.12848v6_60
+Distance: 0.3073
+Title: Unsupervised Data Augmentation for Consistency Training
+Text: Semi-supervised learning lately has shown much promise in improving deep learning models when labeled data is scarce. Common among recent approaches is the use of consistency train...
+
+#10
+Chunk ID: 2504.15133v3_326
+Distance: 0.3077
+Title: EasyEdit2: An Easy-to-use Steering Framework for Editing Large Language Models
+Text: In this paper, we introduce EasyEdit2, a framework designed to enable plug-and-play adjustability for controlling Large Language Model (LLM) behaviors. EasyEdit2 supports a wide ra...
+
+#11
+Chunk ID: 2310.14670v2_110
+Distance: 0.3077
+Title: Dataset Bias Mitigation in Multiple-Choice Visual Question Answering and Beyond
+Text: Vision-language (VL) understanding tasks evaluate models' comprehension of complex visual scenes through multiple-choice questions. However, we have identified two dataset biases t...
+
+#12
+Chunk ID: 2305.13172v3_41
+Distance: 0.3082
+Title: Editing Large Language Models: Problems, Methods, and Opportunities
+Text: Despite the ability to train capable LLMs, the methodology for maintaining their relevancy and rectifying errors remains elusive. To this end, the past few years have witnessed a s...
+
+#13
+Chunk ID: 2608.13760v1_478
+Distance: 0.3108
+Title: Amplified Does Not Mean Predictive: Reasoning Behaviors in Thinking Models
+Text: Which reasoning behaviors are associated with correct answers in reasoning models, and does reasoning-oriented training amplify those behaviors? This distinction is important becau...
+
+#14
+Chunk ID: 2306.01708v2_473
+Distance: 0.3137
+Title: TIES-Merging: Resolving Interference When Merging Models
+Text: Transfer learning - i.e., further fine-tuning a pre-trained model on a downstream task - can confer significant advantages, including improved downstream performance, faster conver...
+
+#15
+Chunk ID: 1503.00841v1_221
+Distance: 0.3145
+Title: Robustly Leveraging Prior Knowledge in Text Classification
+Text: Prior knowledge has been shown very useful to address many natural language processing tasks. Many approaches have been proposed to formalise a variety of knowledge, however, wheth...
+
+#16
+Chunk ID: 2412.02760v1_256
+Distance: 0.3154
+Title: Cosmos-LLaVA: Chatting with the Visual Cosmos-LLaVA: Görselle Sohbet Etmek
+Text: In this study, a Turkish visual instruction model was developed and various model architectures and dataset combinations were analysed to improve the performance of this model. The...
+
+#17
+Chunk ID: 2106.07847v4_189
+Distance: 0.3154
+Title: Learning Stable Classifiers by Transferring Unstable Features
+Text: While unbiased machine learning models are essential for many applications, bias is a human-defined concept that can vary across tasks. Given only input-label pairs, algorithms may...
+
+#18
+Chunk ID: 1809.01479v5_498
+Distance: 0.3200
+Title: UKP-Athene: Multi-Sentence Textual Entailment for Claim Verification
+Text: The Fact Extraction and VERification (FEVER) shared task was launched to support the development of systems able to verify claims by extracting supporting or refuting facts from ra...
+
+#19
+Chunk ID: 2610.29052v1_491
+Distance: 0.3201
+Title: Our Own Jev: Typed Decisions in One Forward Pass, from an In-House Judge to Open LoRA Models
+Text: A typed decision maps evidence, a question and a fixed set of options to a probability for every option, computed in one forward pass, by reading a language model's logits or a sma...
+
+#20
+Chunk ID: 2602.02343v4_10
+Distance: 0.3206
+Title: Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
+Text: Methods for controlling large language models (LLMs), including local weight fine-tuning, LoRA-based adaptation, and activation-based interventions, are often studied in isolation,...
+
+
+Processing question 2/20...
+
+==========================================================================================
+QUESTION
+What does the abbreviation STA stand for in the paper?
+
+EXPECTED ANSWER
+Steering Target Atoms
+
+REFERENCE PAPER
+Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2505.20322v2']
+
+REFERENCE CHUNK IDS
+['2505.20322v2_15']
+
+REFERENCE CONTEXT
+Precise control over language model generation is vital for ensuring both safety and reliability. Although prompt engineering and steering are commonly used to intervene in model behaviors, the vast number of parameters in models often results in highly intertwined internal representations. This interdependency can limit control precision and sometimes lead to unintended side effects. Recent research has explored the use of sparse autoencoders (SAE) to disentangle knowledge in high-dimensional spaces for steering. However, these applications have been limited to toy tasks owing to the nontrivial issue of locating atomic knowledge components. In this paper, we propose Steering Target Atoms (S...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2505.20322v2_15
+Chunk index: 15
+Title: Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
+Text: Precise control over language model generation is vital for ensuring both safety and reliability. Although prompt engineering and steering are commonly used to intervene in model behaviors, the vast number of parameters in models often results in highly intertwined internal representations. This interdependency can limit control precision and somet...
+
+Reference context matches indexed chunk(s): ['2505.20322v2_15']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: DOCUMENT_NOT_FOUND_IN_TOP20
+Document found in top 20: False
+Exact chunk found in top 20: False
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01
+Chunk ID: 2602.23061v3_360
+Distance: 0.3986
+Title: MoDora: Tree-Based Semi-Structured Document Analysis System
+Text: Semi-structured documents integrate diverse interleaved data elements (e.g., tables, charts, hierarchical paragraphs) arranged in various and often irregular layouts. These documen...
+
+#02
+Chunk ID: 2411.17719v1_266
+Distance: 0.4146
+Title: SlideSpawn: An Automatic Slides Generation System for Research Publications
+Text: Research papers are well structured documents. They have text, figures, equations, tables etc., to covey their ideas and findings. They are divided into sections like Introduction,...
+
+#03
+Chunk ID: 2504.03486v2_378
+Distance: 0.4169
+Title: Structured Legal Document Generation in India: A Model-Agnostic Wrapper Approach with VidhikDastaavej
+Text: Automating legal document drafting can improve efficiency and reduce the burden of manual legal work. Yet, the structured generation of private legal documents remains underexplore...
+
+#04
+Chunk ID: 2103.06450v3_188
+Distance: 0.4171
+Title: Full Page Handwriting Recognition via Image to Sequence Extraction
+Text: We present a Neural Network based Handwritten Text Recognition (HTR) model architecture that can be trained to recognize full pages of handwritten or printed text without image seg...
+
+#05
+Chunk ID: 2508.05669v1_8
+Distance: 0.4209
+Title: Fine-Tuning Vision-Language Models for Markdown Conversion of Financial Tables in Malaysian Audited Financial Reports
+Text: Accurately extracting and representing the structure of tabular data from financial documents remains a critical challenge in document understanding, particularly for regulatory an...
+
+#06
+Chunk ID: 2508.08266v2_6
+Distance: 0.4290
+Title: Benchmarking Large Language Models for Geolocating Colonial Virginia Land Grants
+Text: Virginia's seventeenth- and eighteenth-century land patents survive primarily as narrative metes-and-bounds descriptions, limiting spatial analysis. This study systematically evalu...
+
+#07
+Chunk ID: 2404.15592v2_54
+Distance: 0.4310
+Title: ImplicitAVE: An Open-Source Dataset and Multimodal LLMs Benchmark for Implicit Attribute Value Extraction
+Text: Existing datasets for attribute value extraction (AVE) predominantly focus on explicit attribute values while neglecting the implicit ones, lack product images, are often not publi...
+
+#08
+Chunk ID: 2402.12424v5_476
+Distance: 0.4322
+Title: Tables as Texts or Images: Evaluating the Table Reasoning Ability of LLMs and MLLMs
+Text: In this paper, we investigate the effectiveness of various LLMs in interpreting tabular data through different prompting strategies and data formats. Our analyses extend across six...
+
+#09
+Chunk ID: 2609.32041v1_40
+Distance: 0.4324
+Title: Amnesia by Design, Memory By Necessity: Persistent State for Document Intelligence
+Text: Modern Document AI reads contracts, extracts fields, reasons over tables, and grounds answers to page regions, then forgets everything. Processing an amendment the next day begins ...
+
+#10
+Chunk ID: 2102.06732v1_202
+Distance: 0.4326
+Title: Towards Robust Visual Information Extraction in Real World: New Dataset and Novel Solution
+Text: Visual information extraction (VIE) has attracted considerable attention recently owing to its various advanced applications such as document understanding, automatic marking and i...
+
+#11
+Chunk ID: 2209.09118v1_140
+Distance: 0.4378
+Title: OCR for TIFF Compressed Document Images Directly in Compressed Domain Using Text segmentation and Hidden Markov Model
+Text: In today's technological era, document images play an important and integral part in our day to day life, and specifically with the surge of Covid-19, digitally scanned documents h...
+
+#12
+Chunk ID: 2403.05004v1_93
+Distance: 0.4407
+Title: Can't Remember Details in Long Documents? You Need Some R&R
+Text: Long-context large language models (LLMs) hold promise for tasks such as question-answering (QA) over long documents, but they tend to miss important information in the middle of c...
+
+#13
+Chunk ID: 2106.03618v2_42
+Distance: 0.4410
+Title: Document-level Relation Extraction as Semantic Segmentation
+Text: Document-level relation extraction aims to extract relations among multiple entity pairs from a document. Previously proposed graph-based or transformer-based models utilize the en...
+
+#14
+Chunk ID: 2106.07385v3_208
+Distance: 0.4428
+Title: SemEval-2021 Task 11: NLPContributionGraph -- Structuring Scholarly NLP Contributions for a Research Knowledge Graph
+Text: There is currently a gap between the natural language expression of scholarly publications and their structured semantic content modeling to enable intelligent content search. With...
+
+#15
+Chunk ID: 2606.29034v1_349
+Distance: 0.4439
+Title: The strength of clinical evidence is recoverable from language model representations but not from their stated grades
+Text: Large language models (LLMs) increasingly summarize clinical evidence, where a claim's weight depends on how strongly it is supported. Yet these models convey confidence poorly, an...
+
+#16
+Chunk ID: 2411.19378v2_453
+Distance: 0.4443
+Title: Libra: Leveraging Temporal Images for Biomedical Radiology Analysis
+Text: Radiology report generation (RRG) requires advanced medical image analysis, effective temporal reasoning, and accurate text generation. While multimodal large language models (MLLM...
+
+#17
+Chunk ID: 2610.29812v1_496
+Distance: 0.4444
+Title: Real PMIDs, Wrong Papers: Harness Design for Biomedical Claim-Verification Agents
+Text: Literature-searching language agents are becoming a standard component of scientific assistants for the life sciences, yet there is little controlled evidence on which parts of the...
+
+#18
+Chunk ID: 2505.17330v2_31
+Distance: 0.4447
+Title: FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding
+Text: In this work, we propose Few Shot Domain Adapting Graph (FS-DAG), a scalable and efficient model architecture for visually rich document understanding (VRDU) in few-shot settings. ...
+
+#19
+Chunk ID: 1809.00410v1_241
+Distance: 0.4451
+Title: Modeling Topical Coherence in Discourse without Supervision
+Text: Coherence of text is an important attribute to be measured for both manually and automatically generated discourse; but well-defined quantitative metrics for it are still elusive. ...
+
+#20
+Chunk ID: 2508.00679v1_452
+Distance: 0.4479
+Title: Segment First, Retrieve Better: Realistic Legal Search via Rhetorical Role-Based Queries
+Text: Legal precedent retrieval is a cornerstone of the common law system, governed by the principle of stare decisis, which demands consistency in judicial decisions. However, the growi...
+
+
+Processing question 3/20...
+
+==========================================================================================
+QUESTION
+How many datasets does the Universal Video Retrieval Benchmark (UVRB) consist of, and how many high-quality pairs does the scalable synthesis workflow generate?
+
+EXPECTED ANSWER
+UVRB consists of 16 datasets, and the synthesis workflow generates 1.55 million high-quality pairs.
+
+REFERENCE PAPER
+Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2510.27571v1']
+
+REFERENCE CHUNK IDS
+['2510.27571v1_16']
+
+REFERENCE CONTEXT
+The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal capability is suppressed due to the absence of a diagnostic evaluation that defines and demands multi-dimensional generalization. To break this cycle, we introduce a framework built on the co-design of evaluation, data, and modeling. First, we establish the Universal Video Retrieval Benchmark (UVRB), a suite of 16 datasets designed not only to measure performance but also to diagnose critical capability gaps across tasks and domains. Second, guided by UVRB's diagnostics, we introduce a scalable synthesis workflow that...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2510.27571v1_16
+Chunk index: 16
+Title: Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+Text: The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal capability is suppressed due to the absence of a diagnostic evaluation that defines and demands multi-dimensional generalization. To break this cycle, we introduce a framewo...
+
+Reference context matches indexed chunk(s): ['2510.27571v1_16']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2510.27571v1_16
+Distance: 0.1040
+Title: Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+Text: The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal cap...
+
+#02
+Chunk ID: 2501.05874v3_36
+Distance: 0.2087
+Title: VideoRAG: Retrieval-Augmented Generation over Video Corpus
+Text: Retrieval-Augmented Generation (RAG) is a powerful strategy for improving the factual accuracy of models by retrieving external knowledge relevant to queries and incorporating it i...
+
+#03
+Chunk ID: 2303.16406v1_117
+Distance: 0.2107
+Title: Hierarchical Video-Moment Retrieval and Step-Captioning
+Text: There is growing interest in searching for information from large video corpora. Prior works have studied relevant tasks, such as text-based video retrieval, moment retrieval, vide...
+
+#04
+Chunk ID: 2309.10091v1_123
+Distance: 0.2246
+Title: Unified Coarse-to-Fine Alignment for Video-Text Retrieval
+Text: The canonical approach to video-text retrieval leverages a coarse-grained or fine-grained alignment between visual and textual information. However, retrieving the correct video ac...
+
+#05
+Chunk ID: 2311.17136v1_87
+Distance: 0.2375
+Title: UniIR: Training and Benchmarking Universal Multimodal Information Retrievers
+Text: Existing information retrieval (IR) models often assume a homogeneous format, limiting their applicability to diverse user needs, such as searching for images with text description...
+
+#06
+Chunk ID: 2412.19178v2_18
+Distance: 0.2397
+Title: Reversed in Time: A Novel Temporal-Emphasized Benchmark for Cross-Modal Video-Text Retrieval
+Text: Cross-modal (e.g. image-text, video-text) retrieval is an important task in information retrieval and multimodal vision-language understanding field. Temporal understanding makes v...
+
+#07
+Chunk ID: 2406.11230v2_389
+Distance: 0.2397
+Title: Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models
+Text: Multimodal Large Language Models (MLLMs) have shown significant promise in various applications, leading to broad interest from researchers and practitioners alike. However, a comp...
+
+#08
+Chunk ID: 1804.03608v1_223
+Distance: 0.2442
+Title: Imagine This! Scripts to Compositions to Videos
+Text: Imagining a scene described in natural language with realistic layout and appearance of entities is the ultimate test of spatial, visual, and semantic world knowledge. Towards this...
+
+#09
+Chunk ID: 2403.13802v3_303
+Distance: 0.2449
+Title: ZigMa: A DiT-style Zigzag Mamba Diffusion Model
+Text: The diffusion model has long been plagued by scalability and quadratic complexity issues, especially within transformer-based structures. In this study, we aim to leverage the long...
+
+#10
+Chunk ID: 2504.20734v5_50
+Distance: 0.2449
+Title: UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities
+Text: Retrieval-Augmented Generation (RAG) has shown substantial promise in improving factual accuracy by grounding model responses with external knowledge relevant to queries. However, ...
+
+#11
+Chunk ID: 2509.14199v2_465
+Distance: 0.2454
+Title: Dense Video Understanding with Gated Residual Tokenization
+Text: High temporal resolution is essential for capturing fine-grained details in video understanding. However, current video large language models (VLLMs) and benchmarks mostly rely on ...
+
+#12
+Chunk ID: 2503.04812v2_420
+Distance: 0.2469
+Title: LLaVE: Large Language and Vision Embedding Models with Hardness-Weighted Contrastive Learning
+Text: Universal multimodal embedding models play a critical role in tasks such as interleaved image-text retrieval, multimodal RAG, and multimodal clustering. However, our empirical resu...
+
+#13
+Chunk ID: 2512.02425v2_4
+Distance: 0.2483
+Title: WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+Text: Recent advances in video large language models have demonstrated strong capabilities in understanding short clips. However, scaling them to hours- or days-long videos remains highl...
+
+#14
+Chunk ID: 2603.26653v1_375
+Distance: 0.2487
+Title: PerceptionComp: A Video Benchmark for Complex Perception-Centric Reasoning
+Text: We introduce PerceptionComp, a manually annotated benchmark for complex, long-horizon, perception-centric video reasoning. PerceptionComp is designed so that no single moment is su...
+
+#15
+Chunk ID: 2311.10111v1_90
+Distance: 0.2505
+Title: VideoCon: Robust Video-Language Alignment via Contrast Captions
+Text: Despite being (pre)trained on a massive amount of data, state-of-the-art video-language alignment models are not robust to semantically-plausible contrastive changes in the video c...
+
+#16
+Chunk ID: 2606.28344v1_19
+Distance: 0.2506
+Title: PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation
+Text: Augmenting large language models (LLMs) with retrieved web text has become a dominant paradigm, yet the web is not natively textual: existing systems depend on complex parsing pipe...
+
+#17
+Chunk ID: 2302.04858v2_26
+Distance: 0.2513
+Title: Re-ViLM: Retrieval-Augmented Visual Language Model for Zero and Few-Shot Image Captioning
+Text: Augmenting pretrained language models (LMs) with a vision encoder (e.g., Flamingo) has obtained the state-of-the-art results in image-to-text generation. However, these models stor...
+
+#18
+Chunk ID: 2107.07502v2_214
+Distance: 0.2540
+Title: MultiBench: Multiscale Benchmarks for Multimodal Representation Learning
+Text: Learning multimodal representations involves integrating information from multiple heterogeneous sources of data. It is a challenging yet crucial area with numerous real-world appl...
+
+#19
+Chunk ID: 2603.01096v1_427
+Distance: 0.2543
+Title: Unified Vision-Language Modeling via Concept Space Alignment
+Text: We introduce V-SONAR, a vision-language embedding space extended from the text-only embedding space SONAR (Omnilingual Embeddings Team et al., 2026), which supports 1500 text langu...
+
+#20
+Chunk ID: 2305.12689v2_157
+Distance: 0.2550
+Title: FIT: Far-reaching Interleaved Transformers
+Text: We present FIT: a transformer-based architecture with efficient self-attention and adaptive computation. Unlike original transformers, which operate on a single sequence of data to...
+
+
+Processing question 4/20...
+
+==========================================================================================
+QUESTION
+What are the MRR and NDCG performance percentages achieved by the proposed two-step non-parametric ranking approach described in the abstract?
+
+EXPECTED ANSWER
+70.41% for MRR and 72.16% for NDCG
+
+REFERENCE PAPER
+Ensemble of MRR and NDCG models for Visual Dialog
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2104.07511v3']
+
+REFERENCE CHUNK IDS
+['2104.07511v3_44']
+
+REFERENCE CONTEXT
+Assessing an AI agent that can converse in human language and understand visual content is challenging. Generation metrics, such as BLEU scores favor correct syntax over semantics. Hence a discriminative approach is often used, where an agent ranks a set of candidate options. The mean reciprocal rank (MRR) metric evaluates the model performance by taking into account the rank of a single human-derived answer. This approach, however, raises a new challenge: the ambiguity and synonymy of answers, for instance, semantic equivalence (e.g., `yeah' and `yes'). To address this, the normalized discounted cumulative gain (NDCG) metric has been used to capture the relevance of all the correct answers ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2104.07511v3_44
+Chunk index: 44
+Title: Ensemble of MRR and NDCG models for Visual Dialog
+Text: Assessing an AI agent that can converse in human language and understand visual content is challenging. Generation metrics, such as BLEU scores favor correct syntax over semantics. Hence a discriminative approach is often used, where an agent ranks a set of candidate options. The mean reciprocal rank (MRR) metric evaluates the model performance by ...
+
+Reference context matches indexed chunk(s): ['2104.07511v3_44']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2104.07511v3_44
+Distance: 0.2502
+Title: Ensemble of MRR and NDCG models for Visual Dialog
+Text: Assessing an AI agent that can converse in human language and understand visual content is challenging. Generation metrics, such as BLEU scores favor correct syntax over semantics....
+
+#02
+Chunk ID: 1511.05643v1_230
+Distance: 0.2935
+Title: A New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation
+Text: We examine a new form of smooth approximation to the zero one loss in which learning is performed using a reformulation of the widely used logistic function. Our approach is based ...
+
+#03
+Chunk ID: 2107.07002v1_24
+Distance: 0.2946
+Title: The Benchmark Lottery
+Text: The world of empirical machine learning (ML) strongly relies on benchmarks in order to determine the relative effectiveness of different algorithms and methods. This paper proposes...
+
+#04
+Chunk ID: 2310.04407v2_268
+Distance: 0.3042
+Title: Policy-Gradient Training of Language Models for Ranking
+Text: Text retrieval plays a crucial role in incorporating factual knowledge for decision making into language processing pipelines, ranging from chat-based web search to question answer...
+
+#05
+Chunk ID: 2512.24943v2_429
+Distance: 0.3053
+Title: RAIR: A Rule-Aware Benchmark Uniting Challenging Long-Tail and Visual Salience Subset for E-commerce Relevance Assessment
+Text: Search relevance plays a central role in web e-commerce. While large language models (LLMs) have shown significant results on relevance task, existing benchmarks lack sufficient co...
+
+#06
+Chunk ID: 2601.09085v2_346
+Distance: 0.3087
+Title: MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting
+Text: Group Relative Policy Optimization (GRPO) has become a standard approach for training mathematical reasoning models; however, its reliance on multiple completions per prompt makes ...
+
+#07
+Chunk ID: 2410.02381v4_413
+Distance: 0.3091
+Title: MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences
+Text: Understanding the quality of a performance evaluation metric is crucial for ensuring that model outputs align with human preferences. However, it remains unclear how well each metr...
+
+#08
+Chunk ID: 2606.30473v1_352
+Distance: 0.3096
+Title: Field Order Should Not Matter: Permutation-Invariant Embedding Model Fine-Tuning for Structured Metadata Retrieval
+Text: nDCG@10), with the largest gains in low-resource languages. We release the benchmark, pipeline, models, and a reusable PI-FT framework.
+
+#09
+Chunk ID: 2510.01574v1_333
+Distance: 0.3142
+Title: Synthetic Prefixes to Mitigate Bias in Real-Time Neural Query Autocomplete
+Text: We introduce a data-centric approach for mitigating presentation bias in real-time neural query autocomplete systems through the use of synthetic prefixes. These prefixes are gener...
+
+#10
+Chunk ID: 2601.04455v1_431
+Distance: 0.3155
+Title: Re-Rankers as Relevance Judges
+Text: Using large language models (LLMs) to predict relevance judgments has shown promising results. Most studies treat this task as a distinct research line, e.g., focusing on prompt de...
+
+#11
+Chunk ID: 2504.00254v1_408
+Distance: 0.3179
+Title: ElaLoRA: Elastic & Learnable Low-Rank Adaptation for Efficient Model Fine-Tuning
+Text: Low-Rank Adaptation (LoRA) has become a widely adopted technique for fine-tuning large-scale pre-trained models with minimal parameter updates. However, existing methods rely on fi...
+
+#12
+Chunk ID: 2309.10621v3_276
+Distance: 0.3196
+Title: Large language models can accurately predict searcher preferences
+Text: Relevance labels, which indicate whether a search result is valuable to a searcher, are key to evaluating and optimising search systems. The best way to capture the true preference...
+
+#13
+Chunk ID: 2402.14151v2_468
+Distance: 0.3208
+Title: BIRCO: A Benchmark of Information Retrieval Tasks with Complex Objectives
+Text: We present the Benchmark of Information Retrieval (IR) tasks with Complex Objectives (BIRCO). BIRCO evaluates the ability of IR systems to retrieve documents given multi-faceted us...
+
+#14
+Chunk ID: 2203.17081v1_175
+Distance: 0.3215
+Title: Interpretation of Black Box NLP Models: A Survey
+Text: An increasing number of machine learning models have been deployed in domains with high stakes such as finance and healthcare. Despite their superior performances, many models are ...
+
+#15
+Chunk ID: 2505.16886v1_411
+Distance: 0.3221
+Title: Don't "Overthink" Passage Reranking: Is Reasoning Truly Necessary?
+Text: With the growing success of reasoning models across complex natural language tasks, researchers in the Information Retrieval (IR) community have begun exploring how similar reasoni...
+
+#16
+Chunk ID: 2106.07385v3_208
+Distance: 0.3279
+Title: SemEval-2021 Task 11: NLPContributionGraph -- Structuring Scholarly NLP Contributions for a Research Knowledge Graph
+Text: There is currently a gap between the natural language expression of scholarly publications and their structured semantic content modeling to enable intelligent content search. With...
+
+#17
+Chunk ID: 2510.20800v1_417
+Distance: 0.3284
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#18
+Chunk ID: 2510.26474v1_331
+Distance: 0.3291
+Title: Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing
+Text: Self-improvement has emerged as a mainstream paradigm for advancing the reasoning capabilities of large vision-language models (LVLMs), where models explore and learn from successf...
+
+#19
+Chunk ID: 2507.19102v2_339
+Distance: 0.3323
+Title: Distilling a Small Utility-Based Passage Selector to Enhance Retrieval-Augmented Generation
+Text: Retrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating retrieved information. Standard retrieval process prioritized relevance, focusing on top...
+
+#20
+Chunk ID: 2510.26038v1_332
+Distance: 0.3331
+Title: Do Students Debias Like Teachers? On the Distillability of Bias Mitigation Methods
+Text: Knowledge distillation (KD) is an effective method for model compression and transferring knowledge between models. However, its effect on model's robustness against spurious corre...
+
+
+Processing question 5/20...
+
+==========================================================================================
+QUESTION
+Which two language models were used in the experiments to uncover knowledge circuits?
+
+EXPECTED ANSWER
+GPT2 and TinyLLAMA
+
+REFERENCE PAPER
+Knowledge Circuits in Pretrained Transformers
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2405.17969v4']
+
+REFERENCE CHUNK IDS
+['2405.17969v4_47']
+
+REFERENCE CONTEXT
+The remarkable capabilities of modern large language models are rooted in their vast repositories of knowledge encoded within their parameters, enabling them to perceive the world and engage in reasoning. The inner workings of how these models store knowledge have long been a subject of intense interest and investigation among researchers. To date, most studies have concentrated on isolated components within these models, such as the Multilayer Perceptrons and attention head. In this paper, we delve into the computation graph of the language model to uncover the knowledge circuits that are instrumental in articulating specific knowledge. The experiments, conducted with GPT2 and TinyLLAMA, ha...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2405.17969v4_47
+Chunk index: 47
+Title: Knowledge Circuits in Pretrained Transformers
+Text: The remarkable capabilities of modern large language models are rooted in their vast repositories of knowledge encoded within their parameters, enabling them to perceive the world and engage in reasoning. The inner workings of how these models store knowledge have long been a subject of intense interest and investigation among researchers. To date,...
+
+Reference context matches indexed chunk(s): ['2405.17969v4_47']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2405.17969v4_47
+Distance: 0.1251
+Title: Knowledge Circuits in Pretrained Transformers
+Text: The remarkable capabilities of modern large language models are rooted in their vast repositories of knowledge encoded within their parameters, enabling them to perceive the world ...
+
+#02
+Chunk ID: 2407.15017v4_255
+Distance: 0.2046
+Title: Knowledge Mechanisms in Large Language Models: A Survey and Perspective
+Text: Understanding knowledge mechanisms in Large Language Models (LLMs) is crucial for advancing towards trustworthy AGI. This paper reviews knowledge mechanism analysis from a novel ta...
+
+#03
+Chunk ID: 2503.16356v3_17
+Distance: 0.2112
+Title: CaKE: Circuit-aware Editing Enables Generalizable Knowledge Learners
+Text: Knowledge Editing (KE) enables the modification of outdated or incorrect information in large language models (LLMs). While existing KE methods can update isolated facts, they ofte...
+
+#04
+Chunk ID: 2403.19669v2_386
+Distance: 0.2125
+Title: Analyzing the Roles of Language and Vision in Learning from Limited Data
+Text: Does language help make sense of the visual world? How important is it to actually see the world rather than having it described with words? These basic questions about the nature ...
+
+#05
+Chunk ID: 2408.04174v1_286
+Distance: 0.2192
+Title: wav2graph: A Framework for Supervised Learning Knowledge Graph from Speech
+Text: Knowledge graphs (KGs) enhance the performance of large language models (LLMs) and search engines by providing structured, interconnected data that improves reasoning and context-a...
+
+#06
+Chunk ID: 2502.18020v1_393
+Distance: 0.2291
+Title: AfroXLMR-Comet: Multilingual Knowledge Distillation with Attention Matching for Low-Resource languages
+Text: Language model compression through knowledge distillation has emerged as a promising approach for deploying large language models in resource-constrained environments. However, exi...
+
+#07
+Chunk ID: 2310.01405v4_316
+Distance: 0.2313
+Title: Representation Engineering: A Top-Down Approach to AI Transparency
+Text: In this paper, we identify and characterize the emerging area of representation engineering (RepE), an approach to enhancing the transparency of AI systems that draws on insights f...
+
+#08
+Chunk ID: 2307.10246v3_433
+Distance: 0.2320
+Title: Deep Neural Networks and Brain Alignment: Brain Encoding and Decoding (Survey)
+Text: Can artificial intelligence unlock the secrets of the human brain? How do the inner mechanisms of deep learning models relate to our neural circuits? Is it possible to enhance AI b...
+
+#09
+Chunk ID: 2401.01286v5_414
+Distance: 0.2325
+Title: A Comprehensive Study of Knowledge Editing for Large Language Models
+Text: Large Language Models (LLMs) have shown extraordinary capabilities in understanding and generating text that closely mirrors human communication. However, a primary limitation lies...
+
+#10
+Chunk ID: 2310.04406v3_292
+Distance: 0.2342
+Title: Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models
+Text: While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agen...
+
+#11
+Chunk ID: 2502.15589v2_455
+Distance: 0.2360
+Title: LightThinker: Thinking Step-by-Step Compression
+Text: Large language models (LLMs) have shown remarkable performance in complex reasoning tasks, but their efficiency is hindered by the substantial memory and computational costs associ...
+
+#12
+Chunk ID: 2303.00855v2_102
+Distance: 0.2388
+Title: Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents
+Text: Recent progress in large language models (LLMs) has demonstrated the ability to learn and leverage Internet-scale knowledge through pre-training with autoregressive models. Unfortu...
+
+#13
+Chunk ID: 2409.16605v1_239
+Distance: 0.2388
+Title: Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications
+Text: Recent studies have evaluated the creativity/novelty of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, access...
+
+#14
+Chunk ID: 2109.14200v2_170
+Distance: 0.2414
+Title: Can phones, syllables, and words emerge as side-products of cross-situational audiovisual learning? -- A computational investigation
+Text: Decades of research has studied how language learning infants learn to discriminate speech sounds, segment words, and associate words with their meanings. While gradual development...
+
+#15
+Chunk ID: 2505.15075v5_345
+Distance: 0.2421
+Title: Traveling Across Languages: Benchmarking Cross-Lingual Consistency in Multimodal LLMs
+Text: The rapid evolution of multimodal large language models (MLLMs) has significantly enhanced their real-world applications. However, achieving consistent performance across languages...
+
+#16
+Chunk ID: 2407.21783v3_508
+Distance: 0.2448
+Title: The Llama 3 Herd of Models
+Text: Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models th...
+
+#17
+Chunk ID: 2510.26038v1_332
+Distance: 0.2461
+Title: Do Students Debias Like Teachers? On the Distillability of Bias Mitigation Methods
+Text: Knowledge distillation (KD) is an effective method for model compression and transferring knowledge between models. However, its effect on model's robustness against spurious corre...
+
+#18
+Chunk ID: 2403.08319v2_298
+Distance: 0.2475
+Title: Knowledge Conflicts for LLMs: A Survey
+Text: This survey provides an in-depth analysis of knowledge conflicts for large language models (LLMs), highlighting the complex challenges they encounter when blending contextual and p...
+
+#19
+Chunk ID: 2609.09899v1_466
+Distance: 0.2493
+Title: Strangers to Themselves: What Language Models Say About Themselves Is Generic
+Text: Language models can fluently describe how they would behave: whether they would cave to pushback, misuse a tool, or lie under pressure. Is that description actually about the model...
+
+#20
+Chunk ID: 2405.14768v3_3
+Distance: 0.2504
+Title: WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models
+Text: Large language models (LLMs) need knowledge updates to meet the ever-growing world facts and correct the hallucinated responses, facilitating the methods of lifelong model editing....
+
+
+Processing question 6/20...
+
+==========================================================================================
+QUESTION
+What is the range of sequence lengths covered by the tasks in the LRA benchmark?
+
+EXPECTED ANSWER
+From 1K to 16K tokens
+
+REFERENCE PAPER
+Long Range Arena: A Benchmark for Efficient Transformers
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2011.04006v1']
+
+REFERENCE CHUNK IDS
+['2011.04006v1_52']
+
+REFERENCE CONTEXT
+Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transformers have been proposed to tackle this problem, more often than not claiming superior or comparable model quality to vanilla Transformer models. To this date, there is no well-established consensus on how to evaluate this class of models. Moreover, inconsistent benchmarking on a wide spectrum of tasks and datasets makes it difficult to assess relative model quality amongst many models. This paper proposes a systematic and unified benchmark, LRA, specifically focused on evaluating model quality under long-context ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2011.04006v1_52
+Chunk index: 52
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transformers have been proposed to tackle this problem, more often than not claiming superior or comparable model quality to vanilla Transformer models. To this date, there is ...
+
+Reference context matches indexed chunk(s): ['2011.04006v1_52']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2011.04006v1_52
+Distance: 0.2473
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transf...
+
+#02
+Chunk ID: 2308.11696v5_129
+Distance: 0.2541
+Title: Efficient Benchmarking of Language Models
+Text: The increasing versatility of language models (LMs) has given rise to a new class of benchmarks that comprehensively assess a broad range of capabilities. Such benchmarks are assoc...
+
+#03
+Chunk ID: 2403.05004v1_93
+Distance: 0.2900
+Title: Can't Remember Details in Long Documents? You Need Some R&R
+Text: Long-context large language models (LLMs) hold promise for tasks such as question-answering (QA) over long documents, but they tend to miss important information in the middle of c...
+
+#04
+Chunk ID: 2403.19889v1_100
+Distance: 0.2961
+Title: Towards a Robust Retrieval-Based Summarization System
+Text: This paper describes an investigation of the robustness of large language models (LLMs) for retrieval augmented generation (RAG)-based summarization tasks. While LLMs provide summa...
+
+#05
+Chunk ID: 2305.11430v2_392
+Distance: 0.2967
+Title: TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks
+Text: While LLMs have shown great success in understanding and generating text in traditional conversational settings, their potential for performing ill-defined complex tasks is largely...
+
+#06
+Chunk ID: 2305.13172v3_41
+Distance: 0.3030
+Title: Editing Large Language Models: Problems, Methods, and Opportunities
+Text: Despite the ability to train capable LLMs, the methodology for maintaining their relevancy and rectifying errors remains elusive. To this end, the past few years have witnessed a s...
+
+#07
+Chunk ID: 2402.14151v2_468
+Distance: 0.3045
+Title: BIRCO: A Benchmark of Information Retrieval Tasks with Complex Objectives
+Text: We present the Benchmark of Information Retrieval (IR) tasks with Complex Objectives (BIRCO). BIRCO evaluates the ability of IR systems to retrieve documents given multi-faceted us...
+
+#08
+Chunk ID: 2604.19321v1_356
+Distance: 0.3067
+Title: RDP LoRA: Geometry-Driven Identification for Parameter-Efficient Adaptation in Large Language Models
+Text: Fine-tuning Large Language Models (LLMs) remains structurally uncertain despite parameter-efficient methods such as Low-Rank Adaptation (LoRA), as the layer-specific roles of inter...
+
+#09
+Chunk ID: 2609.38851v1_503
+Distance: 0.3069
+Title: Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis
+Text: End-to-end accuracy on compositional tasks records how often MLLMs fail, but cannot distinguish whether a failure reflects an intrinsic deficit in the targeted capability or a casc...
+
+#10
+Chunk ID: 2502.18020v1_393
+Distance: 0.3070
+Title: AfroXLMR-Comet: Multilingual Knowledge Distillation with Attention Matching for Low-Resource languages
+Text: Language model compression through knowledge distillation has emerged as a promising approach for deploying large language models in resource-constrained environments. However, exi...
+
+#11
+Chunk ID: 2608.07411v1_484
+Distance: 0.3082
+Title: GeoBenchLLM: A Comprehensive Benchmark for Evaluating LLMs on Geo-Related Tasks
+Text: In the context of geodata, existing Large Language Models have often been studied in a homogeneous setting, which has considerably limited insights into their generalization capabi...
+
+#12
+Chunk ID: 2604.19793v1_358
+Distance: 0.3085
+Title: SkillGraph: Graph Foundation Priors for LLM Agent Tool Sequence Recommendation
+Text: LLM agents must select tools from large API libraries and order them correctly. Existing methods use semantic similarity for both retrieval and ordering, but ordering depends on in...
+
+#13
+Chunk ID: 2504.00254v1_408
+Distance: 0.3101
+Title: ElaLoRA: Elastic & Learnable Low-Rank Adaptation for Efficient Model Fine-Tuning
+Text: Low-Rank Adaptation (LoRA) has become a widely adopted technique for fine-tuning large-scale pre-trained models with minimal parameter updates. However, existing methods rely on fi...
+
+#14
+Chunk ID: 2507.03958v2_340
+Distance: 0.3122
+Title: A Comparative Study of Specialized LLMs as Dense Retrievers
+Text: While large language models (LLMs) are increasingly deployed as dense retrievers, the impact of their domain-specific specialization on retrieval effectiveness remains underexplore...
+
+#15
+Chunk ID: 2409.19375v3_482
+Distance: 0.3123
+Title: DOTA: Distributional Test-Time Adaptation of Vision-Language Models
+Text: Vision-language foundation models (VLMs), such as CLIP, exhibit remarkable performance across a wide range of tasks. However, deploying these models can be unreliable when signific...
+
+#16
+Chunk ID: 2609.39358v1_505
+Distance: 0.3136
+Title: Working Around the Compute Ceiling: Byte-Exact Memory in Galahad Makes LLM Reading a One-Time Cost LLM Reading a One-Time Cost
+Text: A transformer language model performs a bounded amount of computation per token, and recent work by Vishal Sikka, former CEO of Infosys, argues that this bound limits which tasks a...
+
+#17
+Chunk ID: 2510.20800v1_417
+Distance: 0.3144
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#18
+Chunk ID: 2006.07853v4_182
+Distance: 0.3154
+Title: Continual General Chunking Problem and SyncMap
+Text: Humans possess an inherent ability to chunk sequences into their constituent parts. In fact, this ability is thought to bootstrap language skills and learning of image patterns whi...
+
+#19
+Chunk ID: 2507.02302v1_328
+Distance: 0.3157
+Title: DoMIX: An Efficient Framework for Exploiting Domain Knowledge in Fine-Tuning
+Text: Domain-Adaptive Pre-training (DAP) has recently gained attention for its effectiveness in fine-tuning pre-trained models. Building on this, continual DAP has been explored to devel...
+
+#20
+Chunk ID: 2410.02381v4_413
+Distance: 0.3158
+Title: MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences
+Text: Understanding the quality of a performance evaluation metric is crucial for ensuring that model outputs align with human preferences. However, it remains unclear how well each metr...
+
+
+Processing question 7/20...
+
+==========================================================================================
+QUESTION
+Which two benchmarks were used to evaluate the proposed visual evidence selection method?
+
+EXPECTED ANSWER
+MRAG-Bench and Visual-RAG
+
+REFERENCE PAPER
+Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2605.13277v1']
+
+REFERENCE CHUNK IDS
+['2605.13277v1_57']
+
+REFERENCE CONTEXT
+Visual evidence selection is a critical component of multimodal retrieval-augmented generation (RAG), yet existing methods typically rely on semantic relevance or surface-level similarity, which are often misaligned with the actual utility of visual evidence for downstream reasoning. We reformulate multimodal evidence selection from an information-theoretic perspective by defining evidence utility as the information gain induced on a model's output distribution. To overcome the intractability of answer-space optimization, we introduce a latent notion of evidence helpfulness and theoretically show that, under mild assumptions, ranking evidence by information gain on this latent variable is eq...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2605.13277v1_57
+Chunk index: 57
+Title: Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
+Text: Visual evidence selection is a critical component of multimodal retrieval-augmented generation (RAG), yet existing methods typically rely on semantic relevance or surface-level similarity, which are often misaligned with the actual utility of visual evidence for downstream reasoning. We reformulate multimodal evidence selection from an information-...
+
+Reference context matches indexed chunk(s): ['2605.13277v1_57']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2605.13277v1_57
+Distance: 0.1898
+Title: Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
+Text: Visual evidence selection is a critical component of multimodal retrieval-augmented generation (RAG), yet existing methods typically rely on semantic relevance or surface-level sim...
+
+#02
+Chunk ID: 2608.13267v1_467
+Distance: 0.2205
+Title: How Do VLMs Behave When Blind or Misled? Behavioral Evaluation of VLMs on Scientific Figures
+Text: Existing vision-language model (VLM) benchmarks emphasize perception and reasoning accuracy (how well VLMs describe and reason about what they see in an image), with limited attent...
+
+#03
+Chunk ID: 2608.13167v1_477
+Distance: 0.2620
+Title: TRAPSBench: Vision-Language Models Encode but Fail to Express Epistemic Restraint
+Text: When visual evidence is occluded or chaotic, models should abstain. In this paper, we show that Vision-Language Models (VLMs) can internally distinguish when abstention is required...
+
+#04
+Chunk ID: 2512.24943v2_429
+Distance: 0.2659
+Title: RAIR: A Rule-Aware Benchmark Uniting Challenging Long-Tail and Visual Salience Subset for E-commerce Relevance Assessment
+Text: Search relevance plays a central role in web e-commerce. While large language models (LLMs) have shown significant results on relevance task, existing benchmarks lack sufficient co...
+
+#05
+Chunk ID: 2509.20003v1_458
+Distance: 0.2677
+Title: Table Detection with Active Learning
+Text: Efficient data annotation remains a critical challenge in machine learning, particularly for object detection tasks requiring extensive labeled data. Active learning (AL) has emerg...
+
+#06
+Chunk ID: 2102.06732v1_202
+Distance: 0.2691
+Title: Towards Robust Visual Information Extraction in Real World: New Dataset and Novel Solution
+Text: Visual information extraction (VIE) has attracted considerable attention recently owing to its various advanced applications such as document understanding, automatic marking and i...
+
+#07
+Chunk ID: 2510.27571v1_16
+Distance: 0.2711
+Title: Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+Text: The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal cap...
+
+#08
+Chunk ID: 2412.07148v1_419
+Distance: 0.2727
+Title: MM-PoE: Multiple Choice Reasoning via. Process of Elimination using Multi-Modal Models
+Text: This paper introduces Multiple Choice Reasoning via. Process of Elimination using Multi-Modal models, herein referred to as Multi-Modal Process of Elimination (MM-PoE). This novel ...
+
+#09
+Chunk ID: 2107.07002v1_24
+Distance: 0.2745
+Title: The Benchmark Lottery
+Text: The world of empirical machine learning (ML) strongly relies on benchmarks in order to determine the relative effectiveness of different algorithms and methods. This paper proposes...
+
+#10
+Chunk ID: 2609.11022v1_469
+Distance: 0.2752
+Title: New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models
+Text: A model first sees an image from one physical measurement experiment, such as how far a block coasted, and must answer a question about a new trial, such as whether the block will ...
+
+#11
+Chunk ID: 2603.26653v1_375
+Distance: 0.2765
+Title: PerceptionComp: A Video Benchmark for Complex Perception-Centric Reasoning
+Text: We introduce PerceptionComp, a manually annotated benchmark for complex, long-horizon, perception-centric video reasoning. PerceptionComp is designed so that no single moment is su...
+
+#12
+Chunk ID: 1908.11722v1_194
+Distance: 0.2774
+Title: Fact-Checking Meets Fauxtography: Verifying Claims About Images
+Text: The recent explosion of false claims in social media and on the Web in general has given rise to a lot of manual fact-checking initiatives. Unfortunately, the number of claims that...
+
+#13
+Chunk ID: 2409.09269v3_262
+Distance: 0.2802
+Title: Guiding Vision-Language Model Selection for Visual Question-Answering Across Tasks, Domains, and Knowledge Types
+Text: Visual Question-Answering (VQA) has become key to user experience, particularly after improved generalization capabilities of Vision-Language Models (VLMs). But evaluating VLMs for...
+
+#14
+Chunk ID: 2501.11171v1_304
+Distance: 0.2826
+Title: Counteracting temporal attacks in Video Copy Detection
+Text: Video Copy Detection (VCD) plays a crucial role in copyright protection and content verification by identifying duplicates and near-duplicates in large-scale video databases. The M...
+
+#15
+Chunk ID: 2406.11230v2_389
+Distance: 0.2845
+Title: Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models
+Text: Multimodal Large Language Models (MLLMs) have shown significant promise in various applications, leading to broad interest from researchers and practitioners alike. However, a comp...
+
+#16
+Chunk ID: 2501.09134v1_30
+Distance: 0.2852
+Title: Benchmarking Robustness of Contrastive Learning Models for Medical Image-Report Retrieval
+Text: Medical images and reports offer invaluable insights into patient health. The heterogeneity and complexity of these data hinder effective analysis. To bridge this gap, we investiga...
+
+#17
+Chunk ID: 2211.16492v1_133
+Distance: 0.2877
+Title: Abstract Visual Reasoning with Tangram Shapes
+Text: We introduce KiloGram, a resource for studying abstract visual reasoning in humans and machines. Drawing on the history of tangram puzzles as stimuli in cognitive science, we build...
+
+#18
+Chunk ID: 2510.26474v1_331
+Distance: 0.2882
+Title: Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing
+Text: Self-improvement has emerged as a mainstream paradigm for advancing the reasoning capabilities of large vision-language models (LVLMs), where models explore and learn from successf...
+
+#19
+Chunk ID: 2609.01316v1_9
+Distance: 0.2901
+Title: MIDR: Enrichment-Augmented Indexing for Multimodal Document Retrieval
+Text: Retrieval over visually rich documents has a representation problem: important content often lives in tables, charts, figures, and layout relations that plain OCR linearizes, corru...
+
+#20
+Chunk ID: 2311.02236v1_111
+Distance: 0.2905
+Title: Robust Fine-Tuning of Vision-Language Models for Domain Generalization
+Text: Transfer learning enables the sharing of common knowledge among models for a variety of downstream tasks, but traditional methods suffer in limited training data settings and produ...
+
+
+Processing question 8/20...
+
+==========================================================================================
+QUESTION
+What does the robot first learn by manipulating objects in its environment?
+
+EXPECTED ANSWER
+The association between words and object affordances
+
+REFERENCE PAPER
+Beyond the Self: Using Grounded Affordances to Interpret and Describe Others' Actions
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/1902.09705v1']
+
+REFERENCE CHUNK IDS
+['1902.09705v1_71']
+
+REFERENCE CONTEXT
+We propose a developmental approach that allows a robot to interpret and describe the actions of human agents by reusing previous experience. The robot first learns the association between words and object affordances by manipulating the objects in its environment. It then uses this information to learn a mapping between its own actions and those performed by a human in a shared environment. It finally fuses the information from these two models to interpret and describe human actions in light of its own experience. In our experiments, we show that the model can be used flexibly to do inference on different aspects of the scene. We can predict the effects of an action on the basis of object ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 1902.09705v1_71
+Chunk index: 71
+Title: Beyond the Self: Using Grounded Affordances to Interpret and Describe Others' Actions
+Text: We propose a developmental approach that allows a robot to interpret and describe the actions of human agents by reusing previous experience. The robot first learns the association between words and object affordances by manipulating the objects in its environment. It then uses this information to learn a mapping between its own actions and those p...
+
+Reference context matches indexed chunk(s): ['1902.09705v1_71']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 1902.09705v1_71
+Distance: 0.2126
+Title: Beyond the Self: Using Grounded Affordances to Interpret and Describe Others' Actions
+Text: We propose a developmental approach that allows a robot to interpret and describe the actions of human agents by reusing previous experience. The robot first learns the association...
+
+#02
+Chunk ID: 2011.07384v1_76
+Distance: 0.2225
+Title: Few-shot Object Grounding and Mapping for Natural Language Robot Instruction Following
+Text: We study the problem of learning a robot policy to follow natural language instructions that can be easily extended to reason about new objects. We introduce a few-shot language-co...
+
+#03
+Chunk ID: 2112.03227v4_114
+Distance: 0.2587
+Title: CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+Text: General-purpose robots coexisting with humans in their environment must learn to relate human language to their perceptions and actions to be useful in a range of daily tasks. More...
+
+#04
+Chunk ID: 2208.02918v3_136
+Distance: 0.2712
+Title: LATTE: LAnguage Trajectory TransformEr
+Text: Natural language is one of the most intuitive ways to express human intent. However, translating instructions and commands towards robotic motion generation and deployment in the r...
+
+#05
+Chunk ID: 2303.00855v2_102
+Distance: 0.2748
+Title: Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents
+Text: Recent progress in large language models (LLMs) has demonstrated the ability to learn and leverage Internet-scale knowledge through pre-training with autoregressive models. Unfortu...
+
+#06
+Chunk ID: 2405.19988v3_456
+Distance: 0.2751
+Title: Video-Language Critic: Transferable Reward Functions for Language-Conditioned Robotics
+Text: Natural language is often the easiest and most convenient modality for humans to specify tasks for robots. However, learning to ground language to behavior typically requires impra...
+
+#07
+Chunk ID: 1912.01734v2_235
+Distance: 0.2833
+Title: ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks
+Text: We present ALFRED (Action Learning From Realistic Environments and Directives), a benchmark for learning a mapping from natural language instructions and egocentric vision to seque...
+
+#08
+Chunk ID: 2511.07732v2_381
+Distance: 0.2907
+Title: ViPRA: Video Prediction for Robot Actions
+Text: Can we turn a video prediction model into a robot policy? Videos, including those of humans or teleoperated robots, capture rich physical interactions. However, most of them lack l...
+
+#09
+Chunk ID: 2107.05612v3_209
+Distance: 0.2923
+Title: A Persistent Spatial Semantic Representation for High-level Natural Language Instruction Execution
+Text: Natural language provides an accessible and expressive interface to specify long-term tasks for robotic agents. However, non-experts are likely to specify such tasks with high-leve...
+
+#10
+Chunk ID: 2212.06817v2_118
+Distance: 0.2933
+Title: RT-1: Robotics Transformer for Real-World Control at Scale
+Text: By transferring knowledge from large, diverse, task-agnostic datasets, modern machine learning models can solve specific downstream tasks either zero-shot or with small task-specif...
+
+#11
+Chunk ID: 2610.33794v1_493
+Distance: 0.3076
+Title: One Scan is Enough: Demonstration-Free Adaptation for Language-Guided Navigation
+Text: Deploying a language-guided navigation policy in a new building usually means watching it fail. Public-benchmark VLAs degrade scene by scene as layout, appearance, and language dri...
+
+#12
+Chunk ID: 2401.08577v1_84
+Distance: 0.3110
+Title: MultiPLY: A Multisensory Object-Centric Embodied Large Language Model in 3D World
+Text: Human beings possess the capability to multiply a melange of multisensory cues while actively exploring and interacting with the 3D world. Current multi-modal large language models...
+
+#13
+Chunk ID: 2203.11130v3_176
+Distance: 0.3170
+Title: PACS: A Dataset for Physical Audiovisual CommonSense Reasoning
+Text: In order for AI to be safely deployed in real-world scenarios such as hospitals, schools, and the workplace, it must be able to robustly reason about the physical world. Fundamenta...
+
+#14
+Chunk ID: 2403.19669v2_386
+Distance: 0.3220
+Title: Analyzing the Roles of Language and Vision in Learning from Limited Data
+Text: Does language help make sense of the visual world? How important is it to actually see the world rather than having it described with words? These basic questions about the nature ...
+
+#15
+Chunk ID: 2609.11022v1_469
+Distance: 0.3243
+Title: New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models
+Text: A model first sees an image from one physical measurement experiment, such as how far a block coasted, and must answer a question about a new trial, such as whether the block will ...
+
+#16
+Chunk ID: 2105.11589v2_212
+Distance: 0.3246
+Title: VISITRON: Visual Semantics-Aligned Interactively Trained Object-Navigator
+Text: Interactive robots navigating photo-realistic environments need to be trained to effectively leverage and handle the dynamic nature of dialogue in addition to the challenges underl...
+
+#17
+Chunk ID: 2303.07522v2_120
+Distance: 0.3251
+Title: Audio Visual Language Maps for Robot Navigation
+Text: While interacting in the world is a multi-sensory experience, many robots continue to predominantly rely on visual perception to map and navigate in their environments. In this wor...
+
+#18
+Chunk ID: 2311.17593v1_88
+Distance: 0.3260
+Title: LanGWM: Language Grounded World Model
+Text: Recent advances in deep reinforcement learning have showcased its potential in tackling complex tasks. However, experiments on visual control tasks have revealed that state-of-the-...
+
+#19
+Chunk ID: 2610.34238v1_21
+Distance: 0.3284
+Title: $Δτ$-Bench: Pushing Agents Toward a Moving Capability
+Text: In this paper, we introduce $Δτ$-Bench, an executable agent benchmark that models the structural evolution of large tool ecosystems. In $Δτ$-Bench, independently evolving services ...
+
+#20
+Chunk ID: 1804.08454v2_226
+Distance: 0.3296
+Title: Attention Based Natural Language Grounding by Navigating Virtual Environment
+Text: In this work, we focus on the problem of grounding language by training an agent to follow a set of natural language instructions and navigate to a target object in an environment....
+
+
+Processing question 9/20...
+
+==========================================================================================
+QUESTION
+Which collection of benchmark datasets with realistic distribution shifts was used to evaluate the few-shot fine-tuning recipe for CLIP?
+
+EXPECTED ANSWER
+The WILDS collection
+
+REFERENCE PAPER
+Robust Fine-Tuning of Vision-Language Models for Domain Generalization
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2311.02236v1']
+
+REFERENCE CHUNK IDS
+['2311.02236v1_111']
+
+REFERENCE CONTEXT
+Transfer learning enables the sharing of common knowledge among models for a variety of downstream tasks, but traditional methods suffer in limited training data settings and produce narrow models incapable of effectively generalizing under distribution shifts. Foundation models have recently demonstrated impressive zero-shot inference capabilities and robustness under distribution shifts. However, zero-shot evaluation for these models has been predominantly confined to benchmarks with simple distribution shifts, limiting our understanding of their effectiveness under the more realistic shifts found in practice. Moreover, common fine-tuning methods for these models have yet to be evaluated a...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2311.02236v1_111
+Chunk index: 111
+Title: Robust Fine-Tuning of Vision-Language Models for Domain Generalization
+Text: Transfer learning enables the sharing of common knowledge among models for a variety of downstream tasks, but traditional methods suffer in limited training data settings and produce narrow models incapable of effectively generalizing under distribution shifts. Foundation models have recently demonstrated impressive zero-shot inference capabilities...
+
+Reference context matches indexed chunk(s): ['2311.02236v1_111']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2311.02236v1_111
+Distance: 0.1699
+Title: Robust Fine-Tuning of Vision-Language Models for Domain Generalization
+Text: Transfer learning enables the sharing of common knowledge among models for a variety of downstream tasks, but traditional methods suffer in limited training data settings and produ...
+
+#02
+Chunk ID: 2403.10499v1_91
+Distance: 0.2176
+Title: Benchmarking Zero-Shot Robustness of Multimodal Foundation Models: A Pilot Study
+Text: Pre-training image representations from the raw text about images enables zero-shot vision transfer to downstream tasks. Through pre-training on millions of samples collected from ...
+
+#03
+Chunk ID: 2107.07002v1_24
+Distance: 0.2264
+Title: The Benchmark Lottery
+Text: The world of empirical machine learning (ML) strongly relies on benchmarks in order to determine the relative effectiveness of different algorithms and methods. This paper proposes...
+
+#04
+Chunk ID: 2409.19375v3_482
+Distance: 0.2438
+Title: DOTA: Distributional Test-Time Adaptation of Vision-Language Models
+Text: Vision-language foundation models (VLMs), such as CLIP, exhibit remarkable performance across a wide range of tasks. However, deploying these models can be unreliable when signific...
+
+#05
+Chunk ID: 2404.16030v1_101
+Distance: 0.2519
+Title: MoDE: CLIP Data Experts via Clustering
+Text: The success of contrastive language-image pretraining (CLIP) relies on the supervision from the pairing between images and captions, which tends to be noisy in web-crawled data. We...
+
+#06
+Chunk ID: 2510.27571v1_16
+Distance: 0.2603
+Title: Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+Text: The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal cap...
+
+#07
+Chunk ID: 2107.06383v1_210
+Distance: 0.2663
+Title: How Much Can CLIP Benefit Vision-and-Language Tasks?
+Text: Most existing Vision-and-Language (V&L) models rely on pre-trained visual encoders, using a relatively small set of manually-annotated data (as compared to web-crawled data), to pe...
+
+#08
+Chunk ID: 2312.03818v2_82
+Distance: 0.2692
+Title: Alpha-CLIP: A CLIP Model Focusing on Wherever You Want
+Text: Contrastive Language-Image Pre-training (CLIP) plays an essential role in extracting valuable content information from images across diverse tasks. It aligns textual and visual mod...
+
+#09
+Chunk ID: 2510.20800v1_417
+Distance: 0.2714
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#10
+Chunk ID: 2303.16133v2_116
+Distance: 0.2715
+Title: Exposing and Addressing Cross-Task Inconsistency in Unified Vision-Language Models
+Text: As general purpose vision models get increasingly effective at a wide set of tasks, it is imperative that they be consistent across the tasks they support. Inconsistent AI models a...
+
+#11
+Chunk ID: 2510.11835v1_315
+Distance: 0.2725
+Title: Data or Language Supervision: What Makes CLIP Better than DINO?
+Text: CLIP outperforms self-supervised models like DINO as vision encoders for vision-language models (VLMs), but it remains unclear whether this advantage stems from CLIP's language sup...
+
+#12
+Chunk ID: 2405.00740v4_406
+Distance: 0.2761
+Title: Modeling Caption Diversity in Contrastive Vision-Language Pretraining
+Text: There are a thousand ways to caption an image. Contrastive Language Pretraining (CLIP) on the other hand, works by mapping an image and its caption to a single vector -- limiting h...
+
+#13
+Chunk ID: 2610.20538v1_504
+Distance: 0.2766
+Title: PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis
+Text: Multimodal code intelligence connects the symbolic world of programs with the visual world their execution creates. Interest in this capability is burgeoning, as models are increas...
+
+#14
+Chunk ID: 2406.05766v2_244
+Distance: 0.2778
+Title: Set-CLIP: Exploring Aligned Semantic From Low-Alignment Multimodal Data Through A Distribution View
+Text: Multimodal fusion breaks through the boundaries between diverse modalities and has already achieved notable performances. However, in many specialized fields, it is struggling to o...
+
+#15
+Chunk ID: 2510.26474v1_331
+Distance: 0.2806
+Title: Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing
+Text: Self-improvement has emerged as a mainstream paradigm for advancing the reasoning capabilities of large vision-language models (LVLMs), where models explore and learn from successf...
+
+#16
+Chunk ID: 2011.04006v1_52
+Distance: 0.2811
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transf...
+
+#17
+Chunk ID: 2205.12191v2_171
+Distance: 0.2812
+Title: Reassessing Evaluation Practices in Visual Question Answering: A Case Study on Out-of-Distribution Generalization
+Text: Vision-and-language (V&L) models pretrained on large-scale multimodal data have demonstrated strong performance on various tasks such as image captioning and visual question answer...
+
+#18
+Chunk ID: 2508.11886v1_463
+Distance: 0.2856
+Title: EVTP-IVS: Effective Visual Token Pruning For Unifying Instruction Visual Segmentation In Multi-Modal Large Language Models
+Text: Instructed Visual Segmentation (IVS) tasks require segmenting objects in images or videos based on natural language instructions. While recent multimodal large language models (MLL...
+
+#19
+Chunk ID: 2405.18570v3_291
+Distance: 0.2865
+Title: It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap
+Text: Multi-modal contrastive models such as CLIP achieve state-of-the-art performance in zero-shot classification by embedding input images and texts on a joint representational space. ...
+
+#20
+Chunk ID: 2509.20003v1_458
+Distance: 0.2881
+Title: Table Detection with Active Learning
+Text: Efficient data annotation remains a critical challenge in machine learning, particularly for object detection tasks requiring extensive labeled data. Active learning (AL) has emerg...
+
+
+Processing question 10/20...
+
+==========================================================================================
+QUESTION
+What does the acronym CALVIN stand for in this paper?
+
+EXPECTED ANSWER
+Composing Actions from Language and Vision
+
+REFERENCE PAPER
+CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2112.03227v4']
+
+REFERENCE CHUNK IDS
+['2112.03227v4_114']
+
+REFERENCE CONTEXT
+General-purpose robots coexisting with humans in their environment must learn to relate human language to their perceptions and actions to be useful in a range of daily tasks. Moreover, they need to acquire a diverse repertoire of general-purpose skills that allow composing long-horizon tasks by following unconstrained language instructions. In this paper, we present CALVIN (Composing Actions from Language and Vision), an open-source simulated benchmark to learn long-horizon language-conditioned tasks. Our aim is to make it possible to develop agents that can solve many robotic manipulation tasks over a long horizon, from onboard sensors, and specified only via human language. CALVIN tasks a...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2112.03227v4_114
+Chunk index: 114
+Title: CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+Text: General-purpose robots coexisting with humans in their environment must learn to relate human language to their perceptions and actions to be useful in a range of daily tasks. Moreover, they need to acquire a diverse repertoire of general-purpose skills that allow composing long-horizon tasks by following unconstrained language instructions. In thi...
+
+Reference context matches indexed chunk(s): ['2112.03227v4_114']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: DOCUMENT_NOT_FOUND_IN_TOP20
+Document found in top 20: False
+Exact chunk found in top 20: False
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01
+Chunk ID: 2602.23061v3_360
+Distance: 0.3977
+Title: MoDora: Tree-Based Semi-Structured Document Analysis System
+Text: Semi-structured documents integrate diverse interleaved data elements (e.g., tables, charts, hierarchical paragraphs) arranged in various and often irregular layouts. These documen...
+
+#02
+Chunk ID: 2106.07385v3_208
+Distance: 0.4124
+Title: SemEval-2021 Task 11: NLPContributionGraph -- Structuring Scholarly NLP Contributions for a Research Knowledge Graph
+Text: There is currently a gap between the natural language expression of scholarly publications and their structured semantic content modeling to enable intelligent content search. With...
+
+#03
+Chunk ID: 2610.29812v1_496
+Distance: 0.4129
+Title: Real PMIDs, Wrong Papers: Harness Design for Biomedical Claim-Verification Agents
+Text: Literature-searching language agents are becoming a standard component of scientific assistants for the life sciences, yet there is little controlled evidence on which parts of the...
+
+#04
+Chunk ID: 1809.00410v1_241
+Distance: 0.4136
+Title: Modeling Topical Coherence in Discourse without Supervision
+Text: Coherence of text is an important attribute to be measured for both manually and automatically generated discourse; but well-defined quantitative metrics for it are still elusive. ...
+
+#05
+Chunk ID: 2303.14475v1_103
+Distance: 0.4192
+Title: Informed Machine Learning, Centrality, CNN, Relevant Document Detection, Repatriation of Indigenous Human Remains
+Text: Among the pressing issues facing Australian and other First Nations peoples is the repatriation of the bodily remains of their ancestors, which are currently held in Western scient...
+
+#06
+Chunk ID: 2411.17719v1_266
+Distance: 0.4197
+Title: SlideSpawn: An Automatic Slides Generation System for Research Publications
+Text: Research papers are well structured documents. They have text, figures, equations, tables etc., to covey their ideas and findings. They are divided into sections like Introduction,...
+
+#07
+Chunk ID: 2606.29034v1_349
+Distance: 0.4208
+Title: The strength of clinical evidence is recoverable from language model representations but not from their stated grades
+Text: Large language models (LLMs) increasingly summarize clinical evidence, where a claim's weight depends on how strongly it is supported. Yet these models convey confidence poorly, an...
+
+#08
+Chunk ID: 2410.05252v1_249
+Distance: 0.4233
+Title: Causal Micro-Narratives
+Text: We present a novel approach to classify causal micro-narratives from text. These narratives are sentence-level explanations of the cause(s) and/or effect(s) of a target subject. Th...
+
+#09
+Chunk ID: 2106.03618v2_42
+Distance: 0.4259
+Title: Document-level Relation Extraction as Semantic Segmentation
+Text: Document-level relation extraction aims to extract relations among multiple entity pairs from a document. Previously proposed graph-based or transformer-based models utilize the en...
+
+#10
+Chunk ID: 2508.08266v2_6
+Distance: 0.4279
+Title: Benchmarking Large Language Models for Geolocating Colonial Virginia Land Grants
+Text: Virginia's seventeenth- and eighteenth-century land patents survive primarily as narrative metes-and-bounds descriptions, limiting spatial analysis. This study systematically evalu...
+
+#11
+Chunk ID: 2103.06450v3_188
+Distance: 0.4321
+Title: Full Page Handwriting Recognition via Image to Sequence Extraction
+Text: We present a Neural Network based Handwritten Text Recognition (HTR) model architecture that can be trained to recognize full pages of handwritten or printed text without image seg...
+
+#12
+Chunk ID: 2603.06180v1_382
+Distance: 0.4322
+Title: Contrastive-to-Self-Supervised: A Two-Stage Framework for Script Similarity Learning
+Text: Learning similarity metrics for glyphs and writing systems faces a fundamental challenge: while individual graphemes within invented alphabets can be reliably labeled, the historic...
+
+#13
+Chunk ID: 2505.17330v2_31
+Distance: 0.4332
+Title: FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding
+Text: In this work, we propose Few Shot Domain Adapting Graph (FS-DAG), a scalable and efficient model architecture for visually rich document understanding (VRDU) in few-shot settings. ...
+
+#14
+Chunk ID: 2508.05669v1_8
+Distance: 0.4332
+Title: Fine-Tuning Vision-Language Models for Markdown Conversion of Financial Tables in Malaysian Audited Financial Reports
+Text: Accurately extracting and representing the structure of tabular data from financial documents remains a critical challenge in document understanding, particularly for regulatory an...
+
+#15
+Chunk ID: 2109.07401v1_205
+Distance: 0.4339
+Title: Matching with Transformers in MELT
+Text: One of the strongest signals for automated matching of ontologies and knowledge graphs are the textual descriptions of the concepts. The methods that are typically applied (such as...
+
+#16
+Chunk ID: 2609.32041v1_40
+Distance: 0.4339
+Title: Amnesia by Design, Memory By Necessity: Persistent State for Document Intelligence
+Text: Modern Document AI reads contracts, extracts fields, reasons over tables, and grounds answers to page regions, then forgets everything. Processing an amendment the next day begins ...
+
+#17
+Chunk ID: 2011.08091v3_185
+Distance: 0.4350
+Title: Tweet Sentiment Quantification: An Experimental Re-Evaluation
+Text: Sentiment quantification is the task of training, by means of supervised learning, estimators of the relative frequency (also called ``prevalence'') of sentiment-related classes (s...
+
+#18
+Chunk ID: 1905.07356v1_409
+Distance: 0.4351
+Title: Don't Blame Distributional Semantics if it can't do Entailment
+Text: Distributional semantics has had enormous empirical success in Computational Linguistics and Cognitive Science in modeling various semantic phenomena, such as semantic similarity, ...
+
+#19
+Chunk ID: 2309.12460v2_104
+Distance: 0.4354
+Title: Multimodal Deep Learning for Scientific Imaging Interpretation
+Text: In the domain of scientific imaging, interpreting visual data often demands an intricate combination of human expertise and deep comprehension of the subject materials. This study ...
+
+#20
+Chunk ID: 2406.12052v2_270
+Distance: 0.4359
+Title: UniGLM: Training One Unified Language Model for Text-Attributed Graph Embedding
+Text: Representation learning on text-attributed graphs (TAGs), where nodes are represented by textual descriptions, is crucial for textual and relational knowledge systems and recommend...
+
+
+Processing question 11/20...
+
+==========================================================================================
+QUESTION
+What does the abbreviation SEA stand for in the proposed model for document-level event extraction?
+
+EXPECTED ANSWER
+Schema-based Explicitly Aggregating
+
+REFERENCE PAPER
+Type-aware Decoding via Explicitly Aggregating Event Information for Document-level Event Extraction
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2310.10487v1']
+
+REFERENCE CHUNK IDS
+['2310.10487v1_125']
+
+REFERENCE CONTEXT
+Document-level event extraction (DEE) faces two main challenges: arguments-scattering and multi-event. Although previous methods attempt to address these challenges, they overlook the interference of event-unrelated sentences during event detection and neglect the mutual interference of different event roles during argument extraction. Therefore, this paper proposes a novel Schema-based Explicitly Aggregating~(SEA) model to address these limitations. SEA aggregates event information into event type and role representations, enabling the decoding of event records based on specific type-aware representations. By detecting each event based on its event type representation, SEA mitigates the int...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2310.10487v1_125
+Chunk index: 125
+Title: Type-aware Decoding via Explicitly Aggregating Event Information for Document-level Event Extraction
+Text: Document-level event extraction (DEE) faces two main challenges: arguments-scattering and multi-event. Although previous methods attempt to address these challenges, they overlook the interference of event-unrelated sentences during event detection and neglect the mutual interference of different event roles during argument extraction. Therefore, t...
+
+Reference context matches indexed chunk(s): ['2310.10487v1_125']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2310.10487v1_125
+Distance: 0.1766
+Title: Type-aware Decoding via Explicitly Aggregating Event Information for Document-level Event Extraction
+Text: Document-level event extraction (DEE) faces two main challenges: arguments-scattering and multi-event. Although previous methods attempt to address these challenges, they overlook ...
+
+#02
+Chunk ID: 2505.17330v2_31
+Distance: 0.2266
+Title: FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding
+Text: In this work, we propose Few Shot Domain Adapting Graph (FS-DAG), a scalable and efficient model architecture for visually rich document understanding (VRDU) in few-shot settings. ...
+
+#03
+Chunk ID: 2106.03618v2_42
+Distance: 0.2341
+Title: Document-level Relation Extraction as Semantic Segmentation
+Text: Document-level relation extraction aims to extract relations among multiple entity pairs from a document. Previously proposed graph-based or transformer-based models utilize the en...
+
+#04
+Chunk ID: 2609.32041v1_40
+Distance: 0.2378
+Title: Amnesia by Design, Memory By Necessity: Persistent State for Document Intelligence
+Text: Modern Document AI reads contracts, extracts fields, reasons over tables, and grounds answers to page regions, then forgets everything. Processing an amendment the next day begins ...
+
+#05
+Chunk ID: 2102.06732v1_202
+Distance: 0.2384
+Title: Towards Robust Visual Information Extraction in Real World: New Dataset and Novel Solution
+Text: Visual information extraction (VIE) has attracted considerable attention recently owing to its various advanced applications such as document understanding, automatic marking and i...
+
+#06
+Chunk ID: 2412.20005v2_305
+Distance: 0.2422
+Title: OneKE: A Dockerized Schema-Guided LLM Agent-based Knowledge Extraction System
+Text: We introduce OneKE, a dockerized schema-guided knowledge extraction system, which can extract knowledge from the Web and raw PDF Books, and support various domains (science, news, ...
+
+#07
+Chunk ID: 1809.01479v5_498
+Distance: 0.2493
+Title: UKP-Athene: Multi-Sentence Textual Entailment for Claim Verification
+Text: The Fact Extraction and VERification (FEVER) shared task was launched to support the development of systems able to verify claims by extracting supporting or refuting facts from ra...
+
+#08
+Chunk ID: 2106.07385v3_208
+Distance: 0.2555
+Title: SemEval-2021 Task 11: NLPContributionGraph -- Structuring Scholarly NLP Contributions for a Research Knowledge Graph
+Text: There is currently a gap between the natural language expression of scholarly publications and their structured semantic content modeling to enable intelligent content search. With...
+
+#09
+Chunk ID: 2201.03335v6_115
+Distance: 0.2563
+Title: DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population
+Text: We present an open-source and extensible knowledge extraction toolkit DeepKE, supporting complicated low-resource, document-level and multimodal scenarios in the knowledge base pop...
+
+#10
+Chunk ID: 2511.06582v2_56
+Distance: 0.2620
+Title: TabRAG: Improving Tabular Document Question Answering for Retrieval Augmented Generation via Structured Representations
+Text: Incorporating external knowledge bases in traditional retrieval-augmented generation (RAG) relies on parsing the document, followed by querying a language model with the parsed inf...
+
+#11
+Chunk ID: 2609.37226v1_502
+Distance: 0.2622
+Title: Follow the Entities: A Corpus Map for Agentic Search
+Text: Answering questions and completing tasks over large document collections often requires connecting evidence spread across multiple documents, such as a project's approval recorded ...
+
+#12
+Chunk ID: 2602.23061v3_360
+Distance: 0.2636
+Title: MoDora: Tree-Based Semi-Structured Document Analysis System
+Text: Semi-structured documents integrate diverse interleaved data elements (e.g., tables, charts, hierarchical paragraphs) arranged in various and often irregular layouts. These documen...
+
+#13
+Chunk ID: 2406.11230v2_389
+Distance: 0.2652
+Title: Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models
+Text: Multimodal Large Language Models (MLLMs) have shown significant promise in various applications, leading to broad interest from researchers and practitioners alike. However, a comp...
+
+#14
+Chunk ID: 2103.06450v3_188
+Distance: 0.2665
+Title: Full Page Handwriting Recognition via Image to Sequence Extraction
+Text: We present a Neural Network based Handwritten Text Recognition (HTR) model architecture that can be trained to recognize full pages of handwritten or printed text without image seg...
+
+#15
+Chunk ID: 2601.05266v1_432
+Distance: 0.2672
+Title: Retrieval-Augmented Multi-LLM Ensemble for Industrial Part Specification Extraction
+Text: Industrial part specification extraction from unstructured text remains a persistent challenge in manufacturing, procurement, and maintenance, where manual processing is both time-...
+
+#16
+Chunk ID: 2404.15592v2_54
+Distance: 0.2718
+Title: ImplicitAVE: An Open-Source Dataset and Multimodal LLMs Benchmark for Implicit Attribute Value Extraction
+Text: Existing datasets for attribute value extraction (AVE) predominantly focus on explicit attribute values while neglecting the implicit ones, lack product images, are often not publi...
+
+#17
+Chunk ID: 2403.19889v1_100
+Distance: 0.2727
+Title: Towards a Robust Retrieval-Based Summarization System
+Text: This paper describes an investigation of the robustness of large language models (LLMs) for retrieval augmented generation (RAG)-based summarization tasks. While LLMs provide summa...
+
+#18
+Chunk ID: 2609.01316v1_9
+Distance: 0.2734
+Title: MIDR: Enrichment-Augmented Indexing for Multimodal Document Retrieval
+Text: Retrieval over visually rich documents has a representation problem: important content often lives in tables, charts, figures, and layout relations that plain OCR linearizes, corru...
+
+#19
+Chunk ID: 2604.08920v1_370
+Distance: 0.2748
+Title: Beyond Relevance: Utility-Centric Retrieval in the LLM Era
+Text: Information retrieval systems have traditionally optimized for topical relevance-the degree to which retrieved documents match a query. However, relevance only approximates a deepe...
+
+#20
+Chunk ID: 2606.30473v1_351
+Distance: 0.2762
+Title: Field Order Should Not Matter: Permutation-Invariant Embedding Model Fine-Tuning for Structured Metadata Retrieval
+Text: We study retrieval over catalogs of structured metadata, where each record is a small schema whose fields answer different kinds of query. Embedding a record with a text encoder fi...
+
+
+Processing question 12/20...
+
+==========================================================================================
+QUESTION
+Which of the three CCITT coding modes (horizontal, vertical, or pass mode) gave the most promising OCR results in the proposed compressed domain method?
+
+EXPECTED ANSWER
+Pass mode
+
+REFERENCE PAPER
+OCR for TIFF Compressed Document Images Directly in Compressed Domain Using Text segmentation and Hidden Markov Model
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2209.09118v1']
+
+REFERENCE CHUNK IDS
+['2209.09118v1_140']
+
+REFERENCE CONTEXT
+In today's technological era, document images play an important and integral part in our day to day life, and specifically with the surge of Covid-19, digitally scanned documents have become key source of communication, thus avoiding any sort of infection through physical contact. Storage and transmission of scanned document images is a very memory intensive task, hence compression techniques are being used to reduce the image size before archival and transmission. To extract information or to operate on the compressed images, we have two ways of doing it. The first way is to decompress the image and operate on it and subsequently compress it again for the efficiency of storage and transmiss...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2209.09118v1_140
+Chunk index: 140
+Title: OCR for TIFF Compressed Document Images Directly in Compressed Domain Using Text segmentation and Hidden Markov Model
+Text: In today's technological era, document images play an important and integral part in our day to day life, and specifically with the surge of Covid-19, digitally scanned documents have become key source of communication, thus avoiding any sort of infection through physical contact. Storage and transmission of scanned document images is a very memory...
+
+Reference context matches indexed chunk(s): ['2209.09118v1_140']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2209.09118v1_140
+Distance: 0.2085
+Title: OCR for TIFF Compressed Document Images Directly in Compressed Domain Using Text segmentation and Hidden Markov Model
+Text: In today's technological era, document images play an important and integral part in our day to day life, and specifically with the surge of Covid-19, digitally scanned documents h...
+
+#02
+Chunk ID: 2602.17063v2_347
+Distance: 0.3028
+Title: Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression
+Text: Sub-bit model compression targets storage below one bit per weight; as magnitudes are aggressively compressed, the sign bit becomes a fixed-cost bottleneck. Across Transformers, CN...
+
+#03
+Chunk ID: 2507.13348v1_329
+Distance: 0.3056
+Title: VisionThink: Smart and Efficient Vision Language Model via Reinforcement Learning
+Text: Recent advancements in vision-language models (VLMs) have improved performance by increasing the number of visual tokens, which are often significantly longer than text tokens. How...
+
+#04
+Chunk ID: 2501.09134v1_30
+Distance: 0.3129
+Title: Benchmarking Robustness of Contrastive Learning Models for Medical Image-Report Retrieval
+Text: Medical images and reports offer invaluable insights into patient health. The heterogeneity and complexity of these data hinder effective analysis. To bridge this gap, we investiga...
+
+#05
+Chunk ID: 2603.08942v2_371
+Distance: 0.3193
+Title: BiCLIP: Domain Canonicalization via Structured Geometric Transformation
+Text: Recent advances in vision-language models (VLMs) have demonstrated remarkable zero-shot capabilities, yet adapting these models to specialized domains remains a significant challen...
+
+#06
+Chunk ID: 2403.13802v3_303
+Distance: 0.3234
+Title: ZigMa: A DiT-style Zigzag Mamba Diffusion Model
+Text: The diffusion model has long been plagued by scalability and quadratic complexity issues, especially within transformer-based structures. In this study, we aim to leverage the long...
+
+#07
+Chunk ID: 2505.17330v2_31
+Distance: 0.3281
+Title: FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding
+Text: In this work, we propose Few Shot Domain Adapting Graph (FS-DAG), a scalable and efficient model architecture for visually rich document understanding (VRDU) in few-shot settings. ...
+
+#08
+Chunk ID: 2011.04006v1_52
+Distance: 0.3390
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transf...
+
+#09
+Chunk ID: 2407.21788v1_288
+Distance: 0.3391
+Title: Vision-Language Model Based Handwriting Verification
+Text: Handwriting Verification is a critical in document forensics. Deep learning based approaches often face skepticism from forensic document examiners due to their lack of explainabil...
+
+#10
+Chunk ID: 2503.04812v2_420
+Distance: 0.3406
+Title: LLaVE: Large Language and Vision Embedding Models with Hardness-Weighted Contrastive Learning
+Text: Universal multimodal embedding models play a critical role in tasks such as interleaved image-text retrieval, multimodal RAG, and multimodal clustering. However, our empirical resu...
+
+#11
+Chunk ID: 2406.11230v2_389
+Distance: 0.3421
+Title: Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models
+Text: Multimodal Large Language Models (MLLMs) have shown significant promise in various applications, leading to broad interest from researchers and practitioners alike. However, a comp...
+
+#12
+Chunk ID: 2610.20538v1_504
+Distance: 0.3422
+Title: PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis
+Text: Multimodal code intelligence connects the symbolic world of programs with the visual world their execution creates. Interest in this capability is burgeoning, as models are increas...
+
+#13
+Chunk ID: 2508.08266v2_7
+Distance: 0.3454
+Title: Benchmarking Large Language Models for Geolocating Colonial Virginia Land Grants
+Text: strong cost-accuracy benchmark. External geocoding tools offer no measurable benefit in this evaluation. These findings demonstrate LLMs' potential for scalable, accurate, cost-eff...
+
+#14
+Chunk ID: 2405.20797v2_295
+Distance: 0.3464
+Title: Ovis: Structural Embedding Alignment for Multimodal Large Language Model
+Text: Current Multimodal Large Language Models (MLLMs) typically integrate a pre-trained LLM with another pre-trained vision transformer through a connector, such as an MLP, endowing the...
+
+#15
+Chunk ID: 2411.02571v2_38
+Distance: 0.3475
+Title: MM-Embed: Universal Multimodal Retrieval with Multimodal LLMs
+Text: complex and challenging to understand. These findings also pave the way for advancing universal multimodal retrieval in the future.
+
+#16
+Chunk ID: 2305.12689v2_157
+Distance: 0.3515
+Title: FIT: Far-reaching Interleaved Transformers
+Text: We present FIT: a transformer-based architecture with efficient self-attention and adaptive computation. Unlike original transformers, which operate on a single sequence of data to...
+
+#17
+Chunk ID: 2409.03757v3_402
+Distance: 0.3523
+Title: Lexicon3D: Probing Visual Foundation Models for Complex 3D Scene Understanding
+Text: Complex 3D scene understanding has gained increasing attention, with scene encoding strategies playing a crucial role in this success. However, the optimal scene encoding strategie...
+
+#18
+Chunk ID: 2601.17917v3_353
+Distance: 0.3523
+Title: Streaming-dLLM: Accelerating Diffusion LLMs via Suffix Pruning and Dynamic Decoding
+Text: Diffusion Large Language Models (dLLMs) offer a compelling paradigm for natural language generation, leveraging parallel decoding and bidirectional attention to achieve superior gl...
+
+#19
+Chunk ID: 2403.10499v1_91
+Distance: 0.3525
+Title: Benchmarking Zero-Shot Robustness of Multimodal Foundation Models: A Pilot Study
+Text: Pre-training image representations from the raw text about images enables zero-shot vision transfer to downstream tasks. Through pre-training on millions of samples collected from ...
+
+#20
+Chunk ID: 2405.18570v3_291
+Distance: 0.3542
+Title: It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap
+Text: Multi-modal contrastive models such as CLIP achieve state-of-the-art performance in zero-shot classification by embedding input images and texts on a joint representational space. ...
+
+
+Processing question 13/20...
+
+==========================================================================================
+QUESTION
+What is the name of the new Chinese Biomedical Language Understanding Evaluation benchmark released in this paper?
+
+EXPECTED ANSWER
+ChineseBLUE
+
+REFERENCE PAPER
+Conceptualized Representation Learning for Chinese Biomedical Text Mining
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2008.10813v1']
+
+REFERENCE CHUNK IDS
+['2008.10813v1_216']
+
+REFERENCE CONTEXT
+Biomedical text mining is becoming increasingly important as the number of biomedical documents and web data rapidly grows. Recently, word representation models such as BERT has gained popularity among researchers. However, it is difficult to estimate their performance on datasets containing biomedical texts as the word distributions of general and biomedical corpora are quite different. Moreover, the medical domain has long-tail concepts and terminologies that are difficult to be learned via language models. For the Chinese biomedical text, it is more difficult due to its complex structure and the variety of phrase combinations. In this paper, we investigate how the recently introduced pre-...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2008.10813v1_216
+Chunk index: 216
+Title: Conceptualized Representation Learning for Chinese Biomedical Text Mining
+Text: Biomedical text mining is becoming increasingly important as the number of biomedical documents and web data rapidly grows. Recently, word representation models such as BERT has gained popularity among researchers. However, it is difficult to estimate their performance on datasets containing biomedical texts as the word distributions of general and...
+
+Reference context matches indexed chunk(s): ['2008.10813v1_216']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2008.10813v1_216
+Distance: 0.1657
+Title: Conceptualized Representation Learning for Chinese Biomedical Text Mining
+Text: Biomedical text mining is becoming increasingly important as the number of biomedical documents and web data rapidly grows. Recently, word representation models such as BERT has ga...
+
+#02
+Chunk ID: 2506.10960v3_446
+Distance: 0.2245
+Title: ChineseHarm-Bench: A Chinese Harmful Content Detection Benchmark
+Text: Large language models (LLMs) have been increasingly applied to automated harmful content detection tasks, assisting moderators in identifying policy violations and improving the ov...
+
+#03
+Chunk ID: 2407.21368v3_308
+Distance: 0.2506
+Title: Prompting Medical Large Vision-Language Models to Diagnose Pathologies by Visual Question Answering
+Text: Large Vision-Language Models (LVLMs) have achieved significant success in recent years, and they have been extended to the medical domain. Although demonstrating satisfactory perfo...
+
+#04
+Chunk ID: 2409.16605v1_239
+Distance: 0.2543
+Title: Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications
+Text: Recent studies have evaluated the creativity/novelty of large language models (LLMs) primarily from a semantic perspective, using benchmarks from cognitive science. However, access...
+
+#05
+Chunk ID: 2608.13267v1_467
+Distance: 0.2583
+Title: How Do VLMs Behave When Blind or Misled? Behavioral Evaluation of VLMs on Scientific Figures
+Text: Existing vision-language model (VLM) benchmarks emphasize perception and reasoning accuracy (how well VLMs describe and reason about what they see in an image), with limited attent...
+
+#06
+Chunk ID: 2402.07023v1_96
+Distance: 0.2604
+Title: Gemini Goes to Med School: Exploring the Capabilities of Multimodal Large Language Models on Medical Challenge Problems & Hallucinations
+Text: Large language models have the potential to be valuable in the healthcare industry, but it's crucial to verify their safety and effectiveness through rigorous evaluation. For this ...
+
+#07
+Chunk ID: 2606.29034v1_349
+Distance: 0.2608
+Title: The strength of clinical evidence is recoverable from language model representations but not from their stated grades
+Text: Large language models (LLMs) increasingly summarize clinical evidence, where a claim's weight depends on how strongly it is supported. Yet these models convey confidence poorly, an...
+
+#08
+Chunk ID: 2308.11696v5_129
+Distance: 0.2612
+Title: Efficient Benchmarking of Language Models
+Text: The increasing versatility of language models (LMs) has given rise to a new class of benchmarks that comprehensively assess a broad range of capabilities. Such benchmarks are assoc...
+
+#09
+Chunk ID: 2506.21508v1_441
+Distance: 0.2654
+Title: skLEP: A Slovak General Language Understanding Benchmark
+Text: In this work, we introduce skLEP, the first comprehensive benchmark specifically designed for evaluating Slovak natural language understanding (NLU) models. We have compiled skLEP ...
+
+#10
+Chunk ID: 2405.01583v1_385
+Distance: 0.2677
+Title: MediFact at MEDIQA-M3G 2024: Medical Question Answering in Dermatology with Multimodal Learning
+Text: The MEDIQA-M3G 2024 challenge necessitates novel solutions for Multilingual & Multimodal Medical Answer Generation in dermatology (wai Yim et al., 2024a). This paper addresses the ...
+
+#11
+Chunk ID: 2601.19667v3_471
+Distance: 0.2697
+Title: SynCABEL: Synthetic Contextualized Augmentation for Biomedical Entity Linking
+Text: We present SynCABEL (Synthetic Contextualized Augmentation for Biomedical Entity Linking), a framework that addresses a central bottleneck in supervised biomedical entity linking (...
+
+#12
+Chunk ID: 2311.10697v1_83
+Distance: 0.2706
+Title: PEFT-MedAware: Large Language Model for Medical Awareness
+Text: Chat models are capable of answering a wide range of questions, however, the accuracy of their responses is highly uncertain. In this research, we propose a specialized PEFT-MedAwa...
+
+#13
+Chunk ID: 2106.07385v3_208
+Distance: 0.2735
+Title: SemEval-2021 Task 11: NLPContributionGraph -- Structuring Scholarly NLP Contributions for a Research Knowledge Graph
+Text: There is currently a gap between the natural language expression of scholarly publications and their structured semantic content modeling to enable intelligent content search. With...
+
+#14
+Chunk ID: 2610.29812v1_496
+Distance: 0.2742
+Title: Real PMIDs, Wrong Papers: Harness Design for Biomedical Claim-Verification Agents
+Text: Literature-searching language agents are becoming a standard component of scientific assistants for the life sciences, yet there is little controlled evidence on which parts of the...
+
+#15
+Chunk ID: 2506.02229v1_462
+Distance: 0.2748
+Title: VLCD: Vision-Language Contrastive Distillation for Accurate and Efficient Automatic Placenta Analysis
+Text: Pathological examination of the placenta is an effective method for detecting and mitigating health risks associated with childbirth. Recent advancements in AI have enabled the use...
+
+#16
+Chunk ID: 2512.24943v2_429
+Distance: 0.2776
+Title: RAIR: A Rule-Aware Benchmark Uniting Challenging Long-Tail and Visual Salience Subset for E-commerce Relevance Assessment
+Text: Search relevance plays a central role in web e-commerce. While large language models (LLMs) have shown significant results on relevance task, existing benchmarks lack sufficient co...
+
+#17
+Chunk ID: 2408.04174v1_286
+Distance: 0.2788
+Title: wav2graph: A Framework for Supervised Learning Knowledge Graph from Speech
+Text: Knowledge graphs (KGs) enhance the performance of large language models (LLMs) and search engines by providing structured, interconnected data that improves reasoning and context-a...
+
+#18
+Chunk ID: 2503.24307v1_428
+Distance: 0.2791
+Title: A Systematic Evaluation of LLM Strategies for Mental Health Text Analysis: Fine-tuning vs. Prompt Engineering vs. RAG
+Text: This study presents a systematic comparison of three approaches for the analysis of mental health text using large language models (LLMs): prompt engineering, retrieval augmented g...
+
+#19
+Chunk ID: 2407.05404v1_272
+Distance: 0.2792
+Title: iSign: A Benchmark for Indian Sign Language Processing
+Text: Indian Sign Language has limited resources for developing machine learning and data-driven approaches for automated language processing. Though text/audio-based language processing...
+
+#20
+Chunk ID: 2510.04477v1_335
+Distance: 0.2792
+Title: MedCLM: Learning to Localize and Reason via a CoT-Curriculum in Medical Vision-Language Models
+Text: Bridging clinical diagnostic reasoning with AI remains a central challenge in medical imaging. We introduce MedCLM, an automated pipeline that converts detection datasets into larg...
+
+
+Processing question 14/20...
+
+==========================================================================================
+QUESTION
+What parameter scale is the family of VLMs introduced in this work?
+
+EXPECTED ANSWER
+7-13B scale
+
+REFERENCE PAPER
+Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2402.07865v2']
+
+REFERENCE CHUNK IDS
+['2402.07865v2_279']
+
+REFERENCE CONTEXT
+Visually-conditioned language models (VLMs) have seen growing adoption in applications such as visual dialogue, scene understanding, and robotic task planning; adoption that has fueled a wealth of new models such as LLaVa, InstructBLIP, and PaLI-3. Despite the volume of new releases, key design decisions around image preprocessing, architecture, and optimization are under-explored, making it challenging to understand what factors account for model performance $-$ a challenge further complicated by the lack of objective, consistent evaluations. To address these gaps, we first compile a suite of standardized evaluations spanning visual question answering, object localization, and challenge set...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2402.07865v2_279
+Chunk index: 279
+Title: Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models
+Text: Visually-conditioned language models (VLMs) have seen growing adoption in applications such as visual dialogue, scene understanding, and robotic task planning; adoption that has fueled a wealth of new models such as LLaVa, InstructBLIP, and PaLI-3. Despite the volume of new releases, key design decisions around image preprocessing, architecture, an...
+
+Reference context matches indexed chunk(s): ['2402.07865v2_279']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: DOCUMENT_NOT_FOUND_IN_TOP20
+Document found in top 20: False
+Exact chunk found in top 20: False
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01
+Chunk ID: 2109.10686v2_206
+Distance: 0.2852
+Title: Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers
+Text: There remain many open questions pertaining to the scaling behaviour of Transformer architectures. These scaling decisions and findings can be critical, as training runs often come...
+
+#02
+Chunk ID: 2412.14660v2_269
+Distance: 0.3169
+Title: Unveiling Uncertainty: A Deep Dive into Calibration and Performance of Multimodal Large Language Models
+Text: Multimodal large language models (MLLMs) combine visual and textual data for tasks such as image captioning and visual question answering. Proper uncertainty calibration is crucial...
+
+#03
+Chunk ID: 2301.11316v1_147
+Distance: 0.3244
+Title: Open Problems in Applied Deep Learning
+Text: This work formulates the machine learning mechanism as a bi-level optimization problem. The inner level optimization loop entails minimizing a properly chosen loss function evaluat...
+
+#04
+Chunk ID: 2011.04006v1_52
+Distance: 0.3277
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transf...
+
+#05
+Chunk ID: 2510.20800v1_417
+Distance: 0.3298
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#06
+Chunk ID: 2403.14624v2_233
+Distance: 0.3308
+Title: MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?
+Text: The remarkable progress of Multi-modal Large Language Models (MLLMs) has garnered unparalleled attention, due to their superior performance in visual contexts. However, their capab...
+
+#07
+Chunk ID: 2410.02381v4_413
+Distance: 0.3335
+Title: MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences
+Text: Understanding the quality of a performance evaluation metric is crucial for ensuring that model outputs align with human preferences. However, it remains unclear how well each metr...
+
+#08
+Chunk ID: 2609.38851v1_503
+Distance: 0.3379
+Title: Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis
+Text: End-to-end accuracy on compositional tasks records how often MLLMs fail, but cannot distinguish whether a failure reflects an intrinsic deficit in the targeted capability or a casc...
+
+#09
+Chunk ID: 2305.13172v3_41
+Distance: 0.3391
+Title: Editing Large Language Models: Problems, Methods, and Opportunities
+Text: Despite the ability to train capable LLMs, the methodology for maintaining their relevancy and rectifying errors remains elusive. To this end, the past few years have witnessed a s...
+
+#10
+Chunk ID: 2604.19321v1_356
+Distance: 0.3393
+Title: RDP LoRA: Geometry-Driven Identification for Parameter-Efficient Adaptation in Large Language Models
+Text: Fine-tuning Large Language Models (LLMs) remains structurally uncertain despite parameter-efficient methods such as Low-Rank Adaptation (LoRA), as the layer-specific roles of inter...
+
+#11
+Chunk ID: 2203.17081v1_175
+Distance: 0.3429
+Title: Interpretation of Black Box NLP Models: A Survey
+Text: An increasing number of machine learning models have been deployed in domains with high stakes such as finance and healthcare. Despite their superior performances, many models are ...
+
+#12
+Chunk ID: 1511.05643v1_230
+Distance: 0.3450
+Title: A New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation
+Text: We examine a new form of smooth approximation to the zero one loss in which learning is performed using a reformulation of the widely used logistic function. Our approach is based ...
+
+#13
+Chunk ID: 2605.26533v1_354
+Distance: 0.3451
+Title: A Hybrid Vision-Language Architecture for Automated Defect Reasoning and Report Generation in Industrial Inspection
+Text: Automated industrial inspection requires both precise defect localization and structured maintenance report generation; in current practice these tasks are handled separately, with...
+
+#14
+Chunk ID: 2409.09269v3_262
+Distance: 0.3473
+Title: Guiding Vision-Language Model Selection for Visual Question-Answering Across Tasks, Domains, and Knowledge Types
+Text: Visual Question-Answering (VQA) has become key to user experience, particularly after improved generalization capabilities of Vision-Language Models (VLMs). But evaluating VLMs for...
+
+#15
+Chunk ID: 2311.00047v1_297
+Distance: 0.3493
+Title: Grounding Visual Illusions in Language: Do Vision-Language Models Perceive Illusions Like Humans?
+Text: Vision-Language Models (VLMs) are trained on vast amounts of data captured by humans emulating our understanding of the world. However, known as visual illusions, human's perceptio...
+
+#16
+Chunk ID: 2112.06825v2_167
+Distance: 0.3502
+Title: VL-Adapter: Parameter-Efficient Transfer Learning for Vision-and-Language Tasks
+Text: Recently, fine-tuning language models pre-trained on large text corpora have provided huge improvements on vision-and-language (V&L) tasks as well as on pure language tasks. Howeve...
+
+#17
+Chunk ID: 2410.15509v1_251
+Distance: 0.3519
+Title: Exploring Curriculum Learning for Vision-Language Tasks: A Study on Small-Scale Multimodal Training
+Text: For specialized domains, there is often not a wealth of data with which to train large machine learning models. In such limited data / compute settings, various methods exist aimin...
+
+#18
+Chunk ID: 2407.21368v3_308
+Distance: 0.3521
+Title: Prompting Medical Large Vision-Language Models to Diagnose Pathologies by Visual Question Answering
+Text: Large Vision-Language Models (LVLMs) have achieved significant success in recent years, and they have been extended to the medical domain. Although demonstrating satisfactory perfo...
+
+#19
+Chunk ID: 2304.08612v3_155
+Distance: 0.3528
+Title: Bridging Discrete and Backpropagation: Straight-Through and Beyond
+Text: Backpropagation, the cornerstone of deep learning, is limited to computing gradients for continuous variables. This limitation poses challenges for problems involving discrete late...
+
+#20
+Chunk ID: 2410.11302v1_248
+Distance: 0.3541
+Title: Have the VLMs Lost Confidence? A Study of Sycophancy in VLMs
+Text: In the study of LLMs, sycophancy represents a prevalent hallucination that poses significant challenges to these models. Specifically, LLMs often fail to adhere to original correct...
+
+
+Processing question 15/20...
+
+==========================================================================================
+QUESTION
+How many movie plot summaries are contained in the CMU Movie Summary Corpus used in the evaluation?
+
+EXPECTED ANSWER
+25,203
+
+REFERENCE PAPER
+Feature extraction using Latent Dirichlet Allocation and Neural Networks: A case study on movie synopses
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/1604.01272v1']
+
+REFERENCE CHUNK IDS
+['1604.01272v1_302']
+
+REFERENCE CONTEXT
+Feature extraction has gained increasing attention in the field of machine learning, as in order to detect patterns, extract information, or predict future observations from big data, the urge of informative features is crucial. The process of extracting features is highly linked to dimensionality reduction as it implies the transformation of the data from a sparse high-dimensional space, to higher level meaningful abstractions. This dissertation employs Neural Networks for distributed paragraph representations, and Latent Dirichlet Allocation to capture higher level features of paragraph vectors. Although Neural Networks for distributed paragraph representations are considered the state of ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 1604.01272v1_302
+Chunk index: 302
+Title: Feature extraction using Latent Dirichlet Allocation and Neural Networks: A case study on movie synopses
+Text: Feature extraction has gained increasing attention in the field of machine learning, as in order to detect patterns, extract information, or predict future observations from big data, the urge of informative features is crucial. The process of extracting features is highly linked to dimensionality reduction as it implies the transformation of the d...
+
+Reference context matches indexed chunk(s): ['1604.01272v1_302']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 1604.01272v1_302
+Distance: 0.3014
+Title: Feature extraction using Latent Dirichlet Allocation and Neural Networks: A case study on movie synopses
+Text: Feature extraction has gained increasing attention in the field of machine learning, as in order to detect patterns, extract information, or predict future observations from big da...
+
+#02
+Chunk ID: 2303.16406v1_117
+Distance: 0.3301
+Title: Hierarchical Video-Moment Retrieval and Step-Captioning
+Text: There is growing interest in searching for information from large video corpora. Prior works have studied relevant tasks, such as text-based video retrieval, moment retrieval, vide...
+
+#03
+Chunk ID: 2403.19889v1_100
+Distance: 0.3509
+Title: Towards a Robust Retrieval-Based Summarization System
+Text: This paper describes an investigation of the robustness of large language models (LLMs) for retrieval augmented generation (RAG)-based summarization tasks. While LLMs provide summa...
+
+#04
+Chunk ID: 2406.11230v2_389
+Distance: 0.3644
+Title: Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models
+Text: Multimodal Large Language Models (MLLMs) have shown significant promise in various applications, leading to broad interest from researchers and practitioners alike. However, a comp...
+
+#05
+Chunk ID: 2305.11430v2_392
+Distance: 0.3652
+Title: TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks
+Text: While LLMs have shown great success in understanding and generating text in traditional conversational settings, their potential for performing ill-defined complex tasks is largely...
+
+#06
+Chunk ID: 2509.14199v2_465
+Distance: 0.3664
+Title: Dense Video Understanding with Gated Residual Tokenization
+Text: High temporal resolution is essential for capturing fine-grained details in video understanding. However, current video large language models (VLLMs) and benchmarks mostly rely on ...
+
+#07
+Chunk ID: 2510.27571v1_16
+Distance: 0.3679
+Title: Towards Universal Video Retrieval: Generalizing Video Embedding via Synthesized Multimodal Pyramid Curriculum
+Text: The prevailing video retrieval paradigm is structurally misaligned, as narrow benchmarks incentivize correspondingly limited data and single-task training. Therefore, universal cap...
+
+#08
+Chunk ID: 1804.03608v1_223
+Distance: 0.3732
+Title: Imagine This! Scripts to Compositions to Videos
+Text: Imagining a scene described in natural language with realistic layout and appearance of entities is the ultimate test of spatial, visual, and semantic world knowledge. Towards this...
+
+#09
+Chunk ID: 2507.19362v1_367
+Distance: 0.3760
+Title: LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences
+Text: Large Vision-Language Models (LVLMs) have transformed image captioning, shifting from concise captions to detailed descriptions. We introduce LOTUS, a leaderboard for evaluating de...
+
+#10
+Chunk ID: 1809.00410v1_241
+Distance: 0.3769
+Title: Modeling Topical Coherence in Discourse without Supervision
+Text: Coherence of text is an important attribute to be measured for both manually and automatically generated discourse; but well-defined quantitative metrics for it are still elusive. ...
+
+#11
+Chunk ID: 2411.17719v1_266
+Distance: 0.3783
+Title: SlideSpawn: An Automatic Slides Generation System for Research Publications
+Text: Research papers are well structured documents. They have text, figures, equations, tables etc., to covey their ideas and findings. They are divided into sections like Introduction,...
+
+#12
+Chunk ID: 2311.17076v3_86
+Distance: 0.3786
+Title: Compositional Chain-of-Thought Prompting for Large Multimodal Models
+Text: The combination of strong visual backbones and Large Language Model (LLM) reasoning has led to Large Multimodal Models (LMMs) becoming the current standard for a wide range of visi...
+
+#13
+Chunk ID: 2410.15509v1_251
+Distance: 0.3797
+Title: Exploring Curriculum Learning for Vision-Language Tasks: A Study on Small-Scale Multimodal Training
+Text: For specialized domains, there is often not a wealth of data with which to train large machine learning models. In such limited data / compute settings, various methods exist aimin...
+
+#14
+Chunk ID: 2402.07023v1_96
+Distance: 0.3815
+Title: Gemini Goes to Med School: Exploring the Capabilities of Multimodal Large Language Models on Medical Challenge Problems & Hallucinations
+Text: Large language models have the potential to be valuable in the healthcare industry, but it's crucial to verify their safety and effectiveness through rigorous evaluation. For this ...
+
+#15
+Chunk ID: 2412.19178v2_18
+Distance: 0.3833
+Title: Reversed in Time: A Novel Temporal-Emphasized Benchmark for Cross-Modal Video-Text Retrieval
+Text: Cross-modal (e.g. image-text, video-text) retrieval is an important task in information retrieval and multimodal vision-language understanding field. Temporal understanding makes v...
+
+#16
+Chunk ID: 2512.02425v2_4
+Distance: 0.3835
+Title: WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
+Text: Recent advances in video large language models have demonstrated strong capabilities in understanding short clips. However, scaling them to hours- or days-long videos remains highl...
+
+#17
+Chunk ID: 2512.24943v2_429
+Distance: 0.3841
+Title: RAIR: A Rule-Aware Benchmark Uniting Challenging Long-Tail and Visual Salience Subset for E-commerce Relevance Assessment
+Text: Search relevance plays a central role in web e-commerce. While large language models (LLMs) have shown significant results on relevance task, existing benchmarks lack sufficient co...
+
+#18
+Chunk ID: 2501.05874v3_36
+Distance: 0.3859
+Title: VideoRAG: Retrieval-Augmented Generation over Video Corpus
+Text: Retrieval-Augmented Generation (RAG) is a powerful strategy for improving the factual accuracy of models by retrieving external knowledge relevant to queries and incorporating it i...
+
+#19
+Chunk ID: 2412.07030v5_32
+Distance: 0.3869
+Title: FM2DS: Few-Shot Multimodal Multihop Data Synthesis with Knowledge Distillation for Question Answering
+Text: Multimodal multihop question answering (MMQA) requires reasoning over images and text from multiple sources. Despite advances in visual question answering, this multihop setting re...
+
+#20
+Chunk ID: 2504.19267v3_461
+Distance: 0.3873
+Title: VIST-GPT: Ushering in the Era of Visual Storytelling with LLMs?
+Text: Visual storytelling is an interdisciplinary field combining computer vision and natural language processing to generate cohesive narratives from sequences of images. This paper pre...
+
+
+Processing question 16/20...
+
+==========================================================================================
+QUESTION
+What is the name of the interactive tool introduced for large-scale conversation analysis?
+
+EXPECTED ANSWER
+WildVis
+
+REFERENCE PAPER
+WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2409.03753v2']
+
+REFERENCE CHUNK IDS
+['2409.03753v2_327']
+
+REFERENCE CONTEXT
+The increasing availability of real-world conversation data offers exciting opportunities for researchers to study user-chatbot interactions. However, the sheer volume of this data makes manually examining individual conversations impractical. To overcome this challenge, we introduce WildVis, an interactive tool that enables fast, versatile, and large-scale conversation analysis. WildVis provides search and visualization capabilities in the text and embedding spaces based on a list of criteria. To manage million-scale datasets, we implemented optimizations including search index construction, embedding precomputation and compression, and caching to ensure responsive user interactions within ...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2409.03753v2_327
+Chunk index: 327
+Title: WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild
+Text: The increasing availability of real-world conversation data offers exciting opportunities for researchers to study user-chatbot interactions. However, the sheer volume of this data makes manually examining individual conversations impractical. To overcome this challenge, we introduce WildVis, an interactive tool that enables fast, versatile, and la...
+
+Reference context matches indexed chunk(s): ['2409.03753v2_327']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2409.03753v2_327
+Distance: 0.1640
+Title: WildVis: Open Source Visualizer for Million-Scale Chat Logs in the Wild
+Text: The increasing availability of real-world conversation data offers exciting opportunities for researchers to study user-chatbot interactions. However, the sheer volume of this data...
+
+#02
+Chunk ID: 2408.01417v1_287
+Distance: 0.2178
+Title: Talk Less, Interact Better: Evaluating In-context Conversational Adaptation in Multimodal LLMs
+Text: Humans spontaneously use increasingly efficient language as interactions progress, by adapting and forming ad-hoc conventions. This phenomenon has been studied extensively using re...
+
+#03
+Chunk ID: 1904.05880v3_11
+Distance: 0.2267
+Title: Factor Graph Attention
+Text: Dialog is an effective way to exchange information, but subtle details and nuances are extremely important. While significant progress has paved a path to address visual dialog wit...
+
+#04
+Chunk ID: 2305.11430v2_392
+Distance: 0.2325
+Title: TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks
+Text: While LLMs have shown great success in understanding and generating text in traditional conversational settings, their potential for performing ill-defined complex tasks is largely...
+
+#05
+Chunk ID: 1903.03166v2_70
+Distance: 0.2339
+Title: CLEVR-Dialog: A Diagnostic Dataset for Multi-Round Reasoning in Visual Dialog
+Text: Visual Dialog is a multimodal task of answering a sequence of questions grounded in an image, using the conversation history as context. It entails challenges in vision, language, ...
+
+#06
+Chunk ID: 2412.02142v1_448
+Distance: 0.2345
+Title: Personalized Multimodal Large Language Models: A Survey
+Text: Multimodal Large Language Models (MLLMs) have become increasingly important due to their state-of-the-art performance and ability to integrate multiple data modalities, such as tex...
+
+#07
+Chunk ID: 2509.09689v1_323
+Distance: 0.2392
+Title: Personas within Parameters: Fine-Tuning Small Language Models with Low-Rank Adapters to Mimic User Behaviors
+Text: A long-standing challenge in developing accurate recommendation models is simulating user behavior, mainly due to the complex and stochastic nature of user interactions. Towards th...
+
+#08
+Chunk ID: 2305.13102v1_274
+Distance: 0.2450
+Title: Observations on LLMs for Telecom Domain: Capabilities and Limitations
+Text: The landscape for building conversational interfaces (chatbots) has witnessed a paradigm shift with recent developments in generative Artificial Intelligence (AI) based Large Langu...
+
+#09
+Chunk ID: 2407.20990v1_275
+Distance: 0.2500
+Title: From Feature Importance to Natural Language Explanations Using LLMs with RAG
+Text: As machine learning becomes increasingly integral to autonomous decision-making processes involving human interaction, the necessity of comprehending the model's outputs through co...
+
+#10
+Chunk ID: 2509.21371v1_320
+Distance: 0.2505
+Title: ReGeS: Reciprocal Retrieval-Generation Synergy for Conversational Recommender Systems
+Text: Connecting conversation with external domain knowledge is vital for conversational recommender systems (CRS) to correctly understand user preferences. However, existing solutions e...
+
+#11
+Chunk ID: 2404.02402v1_81
+Distance: 0.2508
+Title: Token Trails: Navigating Contextual Depths in Conversational AI with ChatLLM
+Text: Conversational modeling using Large Language Models (LLMs) requires a nuanced understanding of context to generate coherent and contextually relevant responses. In this paper, we p...
+
+#12
+Chunk ID: 2005.07493v1_198
+Distance: 0.2529
+Title: History for Visual Dialog: Do we really need it?
+Text: Visual Dialog involves "understanding" the dialog history (what has been discussed previously) and the current question (what is asked), in addition to grounding information in the...
+
+#13
+Chunk ID: 2611.10349v1_22
+Distance: 0.2544
+Title: SituRecBench: Evaluating Frontier Models as Situated Recommendation Assistants in 3D Environments
+Text: Recommender systems are transitioning from static retrieval engines into interactive assistants grounded in physical environments. However, current studies largely neglect the comb...
+
+#14
+Chunk ID: 2212.08167v1_143
+Distance: 0.2566
+Title: Evaluation of Synthetic Datasets for Conversational Recommender Systems
+Text: For researchers leveraging Large-Language Models (LLMs) in the generation of training datasets, especially for conversational recommender systems - the absence of robust evaluation...
+
+#15
+Chunk ID: 2412.07030v5_32
+Distance: 0.2612
+Title: FM2DS: Few-Shot Multimodal Multihop Data Synthesis with Knowledge Distillation for Question Answering
+Text: Multimodal multihop question answering (MMQA) requires reasoning over images and text from multiple sources. Despite advances in visual question answering, this multihop setting re...
+
+#16
+Chunk ID: 2503.24307v1_428
+Distance: 0.2672
+Title: A Systematic Evaluation of LLM Strategies for Mental Health Text Analysis: Fine-tuning vs. Prompt Engineering vs. RAG
+Text: This study presents a systematic comparison of three approaches for the analysis of mental health text using large language models (LLMs): prompt engineering, retrieval augmented g...
+
+#17
+Chunk ID: 2403.05004v1_93
+Distance: 0.2675
+Title: Can't Remember Details in Long Documents? You Need Some R&R
+Text: Long-context large language models (LLMs) hold promise for tasks such as question-answering (QA) over long documents, but they tend to miss important information in the middle of c...
+
+#18
+Chunk ID: 2402.12226v5_325
+Distance: 0.2684
+Title: AnyGPT: Unified Multimodal LLM with Discrete Sequence Modeling
+Text: We introduce AnyGPT, an any-to-any multimodal language model that utilizes discrete representations for the unified processing of various modalities, including speech, text, images...
+
+#19
+Chunk ID: 2503.11924v2_454
+Distance: 0.2707
+Title: REGEN: A Dataset and Benchmarks with Natural Language Critiques and Narratives
+Text: This paper introduces a novel dataset REGEN (Reviews Enhanced with GEnerative Narratives), designed to benchmark the conversational capabilities of recommender Large Language Model...
+
+#20
+Chunk ID: 2310.10487v1_125
+Distance: 0.2723
+Title: Type-aware Decoding via Explicitly Aggregating Event Information for Document-level Event Extraction
+Text: Document-level event extraction (DEE) faces two main challenges: arguments-scattering and multi-event. Although previous methods attempt to address these challenges, they overlook ...
+
+
+Processing question 17/20...
+
+==========================================================================================
+QUESTION
+On average, what percentage reduction in wall-clock training time does MMR-GRPO achieve compared to standard GRPO methods?
+
+EXPECTED ANSWER
+70.2%
+
+REFERENCE PAPER
+MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2601.09085v2']
+
+REFERENCE CHUNK IDS
+['2601.09085v2_346']
+
+REFERENCE CONTEXT
+Group Relative Policy Optimization (GRPO) has become a standard approach for training mathematical reasoning models; however, its reliance on multiple completions per prompt makes training computationally expensive. Although recent work has reduced the number of training steps required to reach peak performance, the overall wall-clock training time often remains unchanged or even increases due to higher per-step cost. We propose MMR-GRPO, which integrates Maximal Marginal Relevance to reweigh rewards based on completion diversity. Our key insight is that semantically redundant completions contribute limited marginal learning signal; prioritizing diverse solutions yields more informative upda...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2601.09085v2_346
+Chunk index: 346
+Title: MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting
+Text: Group Relative Policy Optimization (GRPO) has become a standard approach for training mathematical reasoning models; however, its reliance on multiple completions per prompt makes training computationally expensive. Although recent work has reduced the number of training steps required to reach peak performance, the overall wall-clock training time...
+
+Reference context matches indexed chunk(s): ['2601.09085v2_346']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2601.09085v2_346
+Distance: 0.2385
+Title: MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting
+Text: Group Relative Policy Optimization (GRPO) has become a standard approach for training mathematical reasoning models; however, its reliance on multiple completions per prompt makes ...
+
+#02
+Chunk ID: 2510.20800v1_417
+Distance: 0.3138
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#03
+Chunk ID: 2107.07002v1_24
+Distance: 0.3242
+Title: The Benchmark Lottery
+Text: The world of empirical machine learning (ML) strongly relies on benchmarks in order to determine the relative effectiveness of different algorithms and methods. This paper proposes...
+
+#04
+Chunk ID: 2305.13172v3_41
+Distance: 0.3320
+Title: Editing Large Language Models: Problems, Methods, and Opportunities
+Text: Despite the ability to train capable LLMs, the methodology for maintaining their relevancy and rectifying errors remains elusive. To this end, the past few years have witnessed a s...
+
+#05
+Chunk ID: 2308.11696v5_129
+Distance: 0.3339
+Title: Efficient Benchmarking of Language Models
+Text: The increasing versatility of language models (LMs) has given rise to a new class of benchmarks that comprehensively assess a broad range of capabilities. Such benchmarks are assoc...
+
+#06
+Chunk ID: 2402.07023v1_96
+Distance: 0.3372
+Title: Gemini Goes to Med School: Exploring the Capabilities of Multimodal Large Language Models on Medical Challenge Problems & Hallucinations
+Text: Large language models have the potential to be valuable in the healthcare industry, but it's crucial to verify their safety and effectiveness through rigorous evaluation. For this ...
+
+#07
+Chunk ID: 2305.11430v2_392
+Distance: 0.3411
+Title: TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks
+Text: While LLMs have shown great success in understanding and generating text in traditional conversational settings, their potential for performing ill-defined complex tasks is largely...
+
+#08
+Chunk ID: 2412.02760v1_256
+Distance: 0.3427
+Title: Cosmos-LLaVA: Chatting with the Visual Cosmos-LLaVA: Görselle Sohbet Etmek
+Text: In this study, a Turkish visual instruction model was developed and various model architectures and dataset combinations were analysed to improve the performance of this model. The...
+
+#09
+Chunk ID: 2508.08266v2_7
+Distance: 0.3450
+Title: Benchmarking Large Language Models for Geolocating Colonial Virginia Land Grants
+Text: strong cost-accuracy benchmark. External geocoding tools offer no measurable benefit in this evaluation. These findings demonstrate LLMs' potential for scalable, accurate, cost-eff...
+
+#10
+Chunk ID: 2610.29052v1_491
+Distance: 0.3471
+Title: Our Own Jev: Typed Decisions in One Forward Pass, from an In-House Judge to Open LoRA Models
+Text: A typed decision maps evidence, a question and a fixed set of options to a probability for every option, computed in one forward pass, by reading a language model's logits or a sma...
+
+#11
+Chunk ID: 2410.05714v1_247
+Distance: 0.3478
+Title: Enhancing Temporal Modeling of Video LLMs via Time Gating
+Text: Video Large Language Models (Video LLMs) have achieved impressive performance on video-and-language tasks, such as video question answering. However, most existing Video LLMs negle...
+
+#12
+Chunk ID: 2212.08167v1_143
+Distance: 0.3501
+Title: Evaluation of Synthetic Datasets for Conversational Recommender Systems
+Text: For researchers leveraging Large-Language Models (LLMs) in the generation of training datasets, especially for conversational recommender systems - the absence of robust evaluation...
+
+#13
+Chunk ID: 2409.19375v3_482
+Distance: 0.3508
+Title: DOTA: Distributional Test-Time Adaptation of Vision-Language Models
+Text: Vision-language foundation models (VLMs), such as CLIP, exhibit remarkable performance across a wide range of tasks. However, deploying these models can be unreliable when signific...
+
+#14
+Chunk ID: 2407.21368v3_308
+Distance: 0.3518
+Title: Prompting Medical Large Vision-Language Models to Diagnose Pathologies by Visual Question Answering
+Text: Large Vision-Language Models (LVLMs) have achieved significant success in recent years, and they have been extended to the medical domain. Although demonstrating satisfactory perfo...
+
+#15
+Chunk ID: 2504.00254v1_408
+Distance: 0.3540
+Title: ElaLoRA: Elastic & Learnable Low-Rank Adaptation for Efficient Model Fine-Tuning
+Text: Low-Rank Adaptation (LoRA) has become a widely adopted technique for fine-tuning large-scale pre-trained models with minimal parameter updates. However, existing methods rely on fi...
+
+#16
+Chunk ID: 2609.11022v1_469
+Distance: 0.3557
+Title: New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models
+Text: A model first sees an image from one physical measurement experiment, such as how far a block coasted, and must answer a question about a new trial, such as whether the block will ...
+
+#17
+Chunk ID: 2504.20595v1_399
+Distance: 0.3576
+Title: ReasonIR: Training Retrievers for Reasoning Tasks
+Text: We present ReasonIR-8B, the first retriever specifically trained for general reasoning tasks. Existing retrievers have shown limited gains on reasoning tasks, in part because exist...
+
+#18
+Chunk ID: 2203.09161v3_174
+Distance: 0.3578
+Title: How Many Data Samples is an Additional Instruction Worth?
+Text: Recently introduced instruction-paradigm empowers non-expert users to leverage NLP resources by defining a new task in natural language. Instruction-tuned models have significantly...
+
+#19
+Chunk ID: 2204.11588v1_2
+Distance: 0.3589
+Title: Ad Creative Discontinuation Prediction with Multi-Modal Multi-Task Neural Survival Networks
+Text: Discontinuing ad creatives at an appropriate time is one of the most important ad operations that can have a significant impact on sales. Such operational support for ineffective a...
+
+#20
+Chunk ID: 2405.16406v4_391
+Distance: 0.3600
+Title: SpinQuant: LLM quantization with learned rotations
+Text: Post-training quantization (PTQ) techniques applied to weights, activations, and the KV cache greatly reduce memory usage, latency, and power consumption of Large Language Models (...
+
+
+Processing question 18/20...
+
+==========================================================================================
+QUESTION
+What statistical method is the denoising dequantization transform derived from?
+
+EXPECTED ANSWER
+A principled ridge regression objective
+
+REFERENCE PAPER
+Robust Training of Neural Networks at Arbitrary Precision and Sparsity
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2409.09245v3']
+
+REFERENCE CHUNK IDS
+['2409.09245v3_377']
+
+REFERENCE CONTEXT
+The discontinuous operations inherent in quantization and sparsification introduce a long-standing obstacle to backpropagation, particularly in ultra-low precision and sparse regimes. While the community has long viewed quantization as unfriendly to gradient descent due to its lack of smoothness, we pinpoint-for the first time-that the key issue is the absence of a proper gradient path that allows training to learn robustness to quantization noise. The standard Straight-Through Estimator (STE) exacerbates this with its well-understood mismatch: a quantization-aware forward pass but oblivious backward pass, leading to unmanaged error and instability. We solve this by explicitly modeling quant...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2409.09245v3_377
+Chunk index: 377
+Title: Robust Training of Neural Networks at Arbitrary Precision and Sparsity
+Text: The discontinuous operations inherent in quantization and sparsification introduce a long-standing obstacle to backpropagation, particularly in ultra-low precision and sparse regimes. While the community has long viewed quantization as unfriendly to gradient descent due to its lack of smoothness, we pinpoint-for the first time-that the key issue is...
+
+Reference context matches indexed chunk(s): ['2409.09245v3_377']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2409.09245v3_377
+Distance: 0.2049
+Title: Robust Training of Neural Networks at Arbitrary Precision and Sparsity
+Text: The discontinuous operations inherent in quantization and sparsification introduce a long-standing obstacle to backpropagation, particularly in ultra-low precision and sparse regim...
+
+#02
+Chunk ID: 1511.05643v1_230
+Distance: 0.2756
+Title: A New Smooth Approximation to the Zero One Loss with a Probabilistic Interpretation
+Text: We examine a new form of smooth approximation to the zero one loss in which learning is performed using a reformulation of the widely used logistic function. Our approach is based ...
+
+#03
+Chunk ID: 2405.16406v4_391
+Distance: 0.2944
+Title: SpinQuant: LLM quantization with learned rotations
+Text: Post-training quantization (PTQ) techniques applied to weights, activations, and the KV cache greatly reduce memory usage, latency, and power consumption of Large Language Models (...
+
+#04
+Chunk ID: 2403.09635v2_284
+Distance: 0.3041
+Title: Transformers Get Stable: An End-to-End Signal Propagation Theory for Language Models
+Text: In spite of their huge success, transformer models remain difficult to scale in depth. In this work, we develop a unified signal propagation theory and provide formulae that govern...
+
+#05
+Chunk ID: 2302.08374v3_283
+Distance: 0.3053
+Title: Efficiency 360: Efficient Vision Transformers
+Text: Transformers are widely used for solving tasks in natural language processing, computer vision, speech, and music domains. In this paper, we talk about the efficiency of transforme...
+
+#06
+Chunk ID: 2510.26038v1_332
+Distance: 0.3061
+Title: Do Students Debias Like Teachers? On the Distillability of Bias Mitigation Methods
+Text: Knowledge distillation (KD) is an effective method for model compression and transferring knowledge between models. However, its effect on model's robustness against spurious corre...
+
+#07
+Chunk ID: 2011.04006v1_52
+Distance: 0.3063
+Title: Long Range Arena: A Benchmark for Efficient Transformers
+Text: Transformers do not scale very well to long sequence lengths largely because of quadratic self-attention complexity. In the recent months, a wide spectrum of efficient, fast Transf...
+
+#08
+Chunk ID: 2304.08612v3_155
+Distance: 0.3148
+Title: Bridging Discrete and Backpropagation: Straight-Through and Beyond
+Text: Backpropagation, the cornerstone of deep learning, is limited to computing gradients for continuous variables. This limitation poses challenges for problems involving discrete late...
+
+#09
+Chunk ID: 2203.17081v1_175
+Distance: 0.3174
+Title: Interpretation of Black Box NLP Models: A Survey
+Text: An increasing number of machine learning models have been deployed in domains with high stakes such as finance and healthcare. Despite their superior performances, many models are ...
+
+#10
+Chunk ID: 2510.20800v1_417
+Distance: 0.3175
+Title: Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples
+Text: Recently, Sharma et al. suggested a method called Layer-SElective-Rank reduction (LASER) which demonstrated that pruning high-order components of carefully chosen LLM's weight matr...
+
+#11
+Chunk ID: 2601.00417v5_509
+Distance: 0.3182
+Title: Deep Delta Learning
+Text: Transformer residual streams are updated by addition. A sufficiently expressive residual block can represent content replacement, but the residual update itself has no operation th...
+
+#12
+Chunk ID: 2403.13802v3_303
+Distance: 0.3196
+Title: ZigMa: A DiT-style Zigzag Mamba Diffusion Model
+Text: The diffusion model has long been plagued by scalability and quadratic complexity issues, especially within transformer-based structures. In this study, we aim to leverage the long...
+
+#13
+Chunk ID: 2601.17917v3_353
+Distance: 0.3226
+Title: Streaming-dLLM: Accelerating Diffusion LLMs via Suffix Pruning and Dynamic Decoding
+Text: Diffusion Large Language Models (dLLMs) offer a compelling paradigm for natural language generation, leveraging parallel decoding and bidirectional attention to achieve superior gl...
+
+#14
+Chunk ID: 2403.10499v1_91
+Distance: 0.3231
+Title: Benchmarking Zero-Shot Robustness of Multimodal Foundation Models: A Pilot Study
+Text: Pre-training image representations from the raw text about images enables zero-shot vision transfer to downstream tasks. Through pre-training on millions of samples collected from ...
+
+#15
+Chunk ID: 1503.00841v1_221
+Distance: 0.3244
+Title: Robustly Leveraging Prior Knowledge in Text Classification
+Text: Prior knowledge has been shown very useful to address many natural language processing tasks. Many approaches have been proposed to formalise a variety of knowledge, however, wheth...
+
+#16
+Chunk ID: 2503.10622v2_450
+Distance: 0.3248
+Title: Transformers without Normalization
+Text: Normalization layers are ubiquitous in modern neural networks and have long been considered essential. This work demonstrates that Transformers without normalization can achieve th...
+
+#17
+Chunk ID: 2602.17063v2_347
+Distance: 0.3254
+Title: Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression
+Text: Sub-bit model compression targets storage below one bit per weight; as magnitudes are aggressively compressed, the sign bit becomes a fixed-cost bottleneck. Across Transformers, CN...
+
+#18
+Chunk ID: 2507.11017v2_365
+Distance: 0.3267
+Title: First-Order Error Matters: Accurate Compensation for Quantized Large Language Models
+Text: Post-training quantization (PTQ) offers an efficient approach to compressing large language models (LLMs), significantly reducing memory access and computational costs. Existing co...
+
+#19
+Chunk ID: 2603.22286v1_374
+Distance: 0.3268
+Title: WorldCache: Content-Aware Caching for Accelerated Video World Models
+Text: Diffusion Transformers (DiTs) power high-fidelity video world models but remain computationally expensive due to sequential denoising and costly spatio-temporal attention. Training...
+
+#20
+Chunk ID: 2411.15113v1_267
+Distance: 0.3287
+Title: Efficient Pruning of Text-to-Image Models: Insights from Pruning Stable Diffusion
+Text: As text-to-image models grow increasingly powerful and complex, their burgeoning size presents a significant obstacle to widespread adoption, especially on resource-constrained dev...
+
+
+Processing question 19/20...
+
+==========================================================================================
+QUESTION
+What types of attacks are included in the Model→Data (M→D) category of the unified closed-loop threat taxonomy?
+
+EXPECTED ANSWER
+Model inversion, membership inference attacks, and training data extraction attacks.
+
+REFERENCE PAPER
+AI Security in the Foundation Model Era: A Comprehensive Survey from a Unified Perspective
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2603.24857v1']
+
+REFERENCE CHUNK IDS
+['2603.24857v1_379']
+
+REFERENCE CONTEXT
+As machine learning (ML) systems expand in both scale and functionality, the security landscape has become increasingly complex, with a proliferation of attacks and defenses. However, existing studies largely treat these threats in isolation, lacking a coherent framework to expose their shared principles and interdependencies. This fragmented view hinders systematic understanding and limits the design of comprehensive defenses. Crucially, the two foundational assets of ML -- \textbf{data} and \textbf{models} -- are no longer independent; vulnerabilities in one directly compromise the other. The absence of a holistic framework leaves open questions about how these bidirectional risks propagat...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2603.24857v1_379
+Chunk index: 379
+Title: AI Security in the Foundation Model Era: A Comprehensive Survey from a Unified Perspective
+Text: As machine learning (ML) systems expand in both scale and functionality, the security landscape has become increasingly complex, with a proliferation of attacks and defenses. However, existing studies largely treat these threats in isolation, lacking a coherent framework to expose their shared principles and interdependencies. This fragmented view ...
+
+Reference context matches indexed chunk(s): ['2603.24857v1_379']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2603.24857v1_379
+Distance: 0.1951
+Title: AI Security in the Foundation Model Era: A Comprehensive Survey from a Unified Perspective
+Text: As machine learning (ML) systems expand in both scale and functionality, the security landscape has become increasingly complex, with a proliferation of attacks and defenses. Howev...
+
+#02
+Chunk ID: 2510.10281v1_348
+Distance: 0.2742
+Title: ArtPerception: ASCII Art-based Jailbreak on LLMs with Recognition Pre-test
+Text: The integration of Large Language Models (LLMs) into computer applications has introduced transformative capabilities but also significant security challenges. Existing safety alig...
+
+#03
+Chunk ID: 2411.03445v1_252
+Distance: 0.2846
+Title: Solving Trojan Detection Competitions with Linear Weight Classification
+Text: Neural networks can conceal malicious Trojan backdoors that allow a trigger to covertly change the model behavior. Detecting signs of these backdoors, particularly without access t...
+
+#04
+Chunk ID: 2605.14291v1_384
+Distance: 0.2942
+Title: To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model
+Text: The rapid advancement of Large Vision-Language Models (LVLMs) is increasingly accompanied by unauthorized scraping and training on multimodal web data, posing severe copyright and ...
+
+#05
+Chunk ID: 2307.16680v7_306
+Distance: 0.2984
+Title: On the Trustworthiness Landscape of State-of-the-art Generative Models: A Survey and Outlook
+Text: Diffusion models and large language models have emerged as leading-edge generative models, revolutionizing various aspects of human life. However, the practical implementations of ...
+
+#06
+Chunk ID: 2605.29801v1_337
+Distance: 0.2985
+Title: AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security
+Text: Modern open-world agents such as OpenClaw exhibit powerful cross-environment execution capabilities yet introduce broad new safety risk sources. Meanwhile, advanced frontier AI mod...
+
+#07
+Chunk ID: 2406.04313v4_317
+Distance: 0.3005
+Title: Improving Alignment and Robustness with Circuit Breakers
+Text: AI systems can take harmful actions and are highly vulnerable to adversarial attacks. We present an approach, inspired by recent advances in representation engineering, that interr...
+
+#08
+Chunk ID: 2601.18491v2_359
+Distance: 0.3006
+Title: AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security
+Text: The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk ...
+
+#09
+Chunk ID: 2407.05965v3_237
+Distance: 0.3126
+Title: T2VSafetyBench: Evaluating the Safety of Text-to-Video Generative Models
+Text: The recent development of Sora leads to a new era in text-to-video (T2V) generation. Along with this comes the rising concern about its security risks. The generated videos may con...
+
+#10
+Chunk ID: 2106.07847v4_189
+Distance: 0.3259
+Title: Learning Stable Classifiers by Transferring Unstable Features
+Text: While unbiased machine learning models are essential for many applications, bias is a human-defined concept that can vary across tasks. Given only input-label pairs, algorithms may...
+
+#11
+Chunk ID: 2203.17081v1_175
+Distance: 0.3268
+Title: Interpretation of Black Box NLP Models: A Survey
+Text: An increasing number of machine learning models have been deployed in domains with high stakes such as finance and healthcare. Despite their superior performances, many models are ...
+
+#12
+Chunk ID: 2604.20511v1_357
+Distance: 0.3315
+Title: CHASM: Unveiling Covert Advertisements on Chinese Social Media
+Text: Current benchmarks for evaluating large language models (LLMs) in social media moderation completely overlook a serious threat: covert advertisements, which disguise themselves as ...
+
+#13
+Chunk ID: 2109.13916v5_191
+Distance: 0.3340
+Title: Unsolved Problems in ML Safety
+Text: Machine learning (ML) systems are rapidly increasing in size, are acquiring new capabilities, and are increasingly deployed in high-stakes settings. As with other powerful technolo...
+
+#14
+Chunk ID: 2407.15211v2_265
+Distance: 0.3350
+Title: Failures to Find Transferable Image Jailbreaks Between Vision-Language Models
+Text: The integration of new modalities into frontier AI systems offers exciting capabilities, but also increases the possibility such systems can be adversarially manipulated in undesir...
+
+#15
+Chunk ID: 2408.07045v1_263
+Distance: 0.3363
+Title: TableGuard -- Securing Structured & Unstructured Data
+Text: With the increasing demand for data sharing across platforms and organizations, ensuring the privacy and security of sensitive information has become a critical challenge. This pap...
+
+#16
+Chunk ID: 2506.10960v3_446
+Distance: 0.3425
+Title: ChineseHarm-Bench: A Chinese Harmful Content Detection Benchmark
+Text: Large language models (LLMs) have been increasingly applied to automated harmful content detection tasks, assisting moderators in identifying policy violations and improving the ov...
+
+#17
+Chunk ID: 2509.20003v1_458
+Distance: 0.3449
+Title: Table Detection with Active Learning
+Text: Efficient data annotation remains a critical challenge in machine learning, particularly for object detection tasks requiring extensive labeled data. Active learning (AL) has emerg...
+
+#18
+Chunk ID: 2310.12086v3_46
+Distance: 0.3480
+Title: FactCHD: Benchmarking Fact-Conflicting Hallucination Detection
+Text: Despite their impressive generative capabilities, LLMs are hindered by fact-conflicting hallucinations in real-world applications. The accurate identification of hallucinations in ...
+
+#19
+Chunk ID: 2510.26038v1_332
+Distance: 0.3482
+Title: Do Students Debias Like Teachers? On the Distillability of Bias Mitigation Methods
+Text: Knowledge distillation (KD) is an effective method for model compression and transferring knowledge between models. However, its effect on model's robustness against spurious corre...
+
+#20
+Chunk ID: 1809.01479v5_498
+Distance: 0.3486
+Title: UKP-Athene: Multi-Sentence Textual Entailment for Claim Verification
+Text: The Fact Extraction and VERification (FEVER) shared task was launched to support the development of systems able to verify claims by extracting supporting or refuting facts from ra...
+
+
+Processing question 20/20...
+
+==========================================================================================
+QUESTION
+How much more sample-efficient is policy training on Meta-World tasks when using the Video-Language Critic reward model compared to a sparse reward only, when trained on Open X-Embodiment data?
+
+EXPECTED ANSWER
+2x more sample-efficient
+
+REFERENCE PAPER
+Video-Language Critic: Transferable Reward Functions for Language-Conditioned Robotics
+
+REFERENCE DOCUMENT IDS
+['http://arxiv.org/abs/2405.19988v3']
+
+REFERENCE CHUNK IDS
+['2405.19988v3_456']
+
+REFERENCE CONTEXT
+Natural language is often the easiest and most convenient modality for humans to specify tasks for robots. However, learning to ground language to behavior typically requires impractical amounts of diverse, language-annotated demonstrations collected on each target robot. In this work, we aim to separate the problem of what to accomplish from how to accomplish it, as the former can benefit from substantial amounts of external observation-only data, and only the latter depends on a specific robot embodiment. To this end, we propose Video-Language Critic, a reward model that can be trained on readily available cross-embodiment data using contrastive learning and a temporal ranking objective, a...
+
+ REFERENCE IN CURRENT INDEX 
+Reference document found. Indexed chunks: 1
+
+Chunk ID: 2405.19988v3_456
+Chunk index: 456
+Title: Video-Language Critic: Transferable Reward Functions for Language-Conditioned Robotics
+Text: Natural language is often the easiest and most convenient modality for humans to specify tasks for robots. However, learning to ground language to behavior typically requires impractical amounts of diverse, language-annotated demonstrations collected on each target robot. In this work, we aim to separate the problem of what to accomplish from how t...
+
+Reference context matches indexed chunk(s): ['2405.19988v3_456']
+
+========== RETRIEVAL DIAGNOSIS ==========
+Status: EXACT_REFERENCE_CHUNK_FOUND
+Document found in top 20: True
+Exact chunk found in top 20: True
+Retrieved candidates: 20
+
+========== INITIAL BI-ENCODER TOP 20 ==========
+
+#01 [REFERENCE CHUNK, REFERENCE DOCUMENT]
+Chunk ID: 2405.19988v3_456
+Distance: 0.0987
+Title: Video-Language Critic: Transferable Reward Functions for Language-Conditioned Robotics
+Text: Natural language is often the easiest and most convenient modality for humans to specify tasks for robots. However, learning to ground language to behavior typically requires impra...
+
+#02
+Chunk ID: 2508.06944v3_318
+Distance: 0.1786
+Title: AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal Imitation-Exploration Balance
+Text: Large Language Models (LLMs) are typically fine-tuned for reasoning tasks through a two-stage pipeline of Supervised Fine-Tuning (SFT) followed by Reinforcement Learning (RL), a pr...
+
+#03
+Chunk ID: 2311.17593v1_88
+Distance: 0.1850
+Title: LanGWM: Language Grounded World Model
+Text: Recent advances in deep reinforcement learning have showcased its potential in tackling complex tasks. However, experiments on visual control tasks have revealed that state-of-the-...
+
+#04
+Chunk ID: 1804.09160v2_225
+Distance: 0.1909
+Title: No Metrics Are Perfect: Adversarial Reward Learning for Visual Storytelling
+Text: Though impressive results have been achieved in visual captioning, the task of generating abstract stories from photo streams is still a little-tapped problem. Different from capti...
+
+#05
+Chunk ID: 2602.02343v4_10
+Distance: 0.1997
+Title: Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
+Text: Methods for controlling large language models (LLMs), including local weight fine-tuning, LoRA-based adaptation, and activation-based interventions, are often studied in isolation,...
+
+#06
+Chunk ID: 2603.26775v1_474
+Distance: 0.1998
+Title: Learning to Select Visual In-Context Demonstrations
+Text: Multimodal Large Language Models (MLLMs) adapt to visual tasks via in-context learning (ICL), which relies heavily on demonstration quality. The dominant demonstration selection st...
+
+#07
+Chunk ID: 2510.26474v1_331
+Distance: 0.2008
+Title: Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing
+Text: Self-improvement has emerged as a mainstream paradigm for advancing the reasoning capabilities of large vision-language models (LVLMs), where models explore and learn from successf...
+
+#08
+Chunk ID: 2511.07732v2_381
+Distance: 0.2018
+Title: ViPRA: Video Prediction for Robot Actions
+Text: Can we turn a video prediction model into a robot policy? Videos, including those of humans or teleoperated robots, capture rich physical interactions. However, most of them lack l...
+
+#09
+Chunk ID: 2203.09161v3_174
+Distance: 0.2027
+Title: How Many Data Samples is an Additional Instruction Worth?
+Text: Recently introduced instruction-paradigm empowers non-expert users to leverage NLP resources by defining a new task in natural language. Instruction-tuned models have significantly...
+
+#10
+Chunk ID: 2112.03227v4_114
+Distance: 0.2047
+Title: CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+Text: General-purpose robots coexisting with humans in their environment must learn to relate human language to their perceptions and actions to be useful in a range of daily tasks. More...
+
+#11
+Chunk ID: 2601.09085v2_346
+Distance: 0.2048
+Title: MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting
+Text: Group Relative Policy Optimization (GRPO) has become a standard approach for training mathematical reasoning models; however, its reliance on multiple completions per prompt makes ...
+
+#12
+Chunk ID: 2303.00855v2_102
+Distance: 0.2060
+Title: Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents
+Text: Recent progress in large language models (LLMs) has demonstrated the ability to learn and leverage Internet-scale knowledge through pre-training with autoregressive models. Unfortu...
+
+#13
+Chunk ID: 2502.13487v2_415
+Distance: 0.2077
+Title: Transferring Textual Preferences to Vision-Language Understanding through Model Merging
+Text: Large vision-language models (LVLMs) perform outstandingly across various multimodal tasks. However, their ability to evaluate generated content remains limited, and training visio...
+
+#14
+Chunk ID: 2609.09899v1_466
+Distance: 0.2080
+Title: Strangers to Themselves: What Language Models Say About Themselves Is Generic
+Text: Language models can fluently describe how they would behave: whether they would cave to pushback, misuse a tool, or lie under pressure. Is that description actually about the model...
+
+#15
+Chunk ID: 2402.07865v2_279
+Distance: 0.2087
+Title: Prismatic VLMs: Investigating the Design Space of Visually-Conditioned Language Models
+Text: Visually-conditioned language models (VLMs) have seen growing adoption in applications such as visual dialogue, scene understanding, and robotic task planning; adoption that has fu...
+
+#16
+Chunk ID: 1912.01734v2_235
+Distance: 0.2170
+Title: ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks
+Text: We present ALFRED (Action Learning From Realistic Environments and Directives), a benchmark for learning a mapping from natural language instructions and egocentric vision to seque...
+
+#17
+Chunk ID: 2602.22831v2_383
+Distance: 0.2171
+Title: Direction-Flipped Influence Audits Reveal Hidden Structure in Moral Choices of LLMs
+Text: Moral benchmarks for LLMs typically score models on context-free prompts, implicitly treating the measured choice rate as stable. We test this assumption with a direction-flipped i...
+
+#18
+Chunk ID: 2410.02381v4_413
+Distance: 0.2179
+Title: MetaMetrics: Calibrating Metrics For Generation Tasks Using Human Preferences
+Text: Understanding the quality of a performance evaluation metric is crucial for ensuring that model outputs align with human preferences. However, it remains unclear how well each metr...
+
+#19
+Chunk ID: 1712.01329v1_27
+Distance: 0.2181
+Title: Examining Cooperation in Visual Dialog Models
+Text: In this work we propose a blackbox intervention method for visual dialog models, with the aim of assessing the contribution of individual linguistic or visual components. Concretel...
+
+#20
+Chunk ID: 2407.00902v3_394
+Distance: 0.2197
+Title: From Introspection to Best Practices: Principled Analysis of Demonstrations in Multimodal In-Context Learning
+Text: Motivated by in-context learning (ICL) capabilities of Large Language Models (LLMs), multimodal LLMs with additional visual modality are also exhibited with similar ICL abilities w...
+
+
+========== FINAL DIAGNOSTIC SUMMARY ==========
+DOCUMENT_NOT_FOUND_IN_TOP20: 3
+EXACT_REFERENCE_CHUNK_FOUND: 17
+
+Questions requiring inspection:
+- [DOCUMENT_NOT_FOUND_IN_TOP20] What does the abbreviation STA stand for in the paper?
+- [DOCUMENT_NOT_FOUND_IN_TOP20] What does the acronym CALVIN stand for in this paper?
+- [DOCUMENT_NOT_FOUND_IN_TOP20] What parameter scale is the family of VLMs introduced in this work?
+
+Inspection completed.
