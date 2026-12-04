@@ -3,7 +3,7 @@
 
 from dataclasses import dataclass
 from src.embeddings import embed_texts
-from src.vectorstore import get_client, get_or_create_collection, query as vs_query
+from src.vectorstore import COLLECTION_NAME, get_client, get_or_create_collection, query as vs_query
 
 #We first create a dataclass to hold the retrieved chunks of text, along with their metadata and distance from the query vector.
 @dataclass
@@ -22,14 +22,14 @@ class RetrievalTrace:
 
 
 #Our retrive funcion. Retrieves candidates (n_candidates) and preserve the final selection (n_results).
-def retrieve_with_trace(question: str, n_results:int=3, use_reranking: bool = False, n_candidates: int = 20) -> RetrievalTrace:
+def retrieve_with_trace(question: str, n_results:int=3, use_reranking: bool = False, n_candidates: int = 20,collection_name: str = COLLECTION_NAME) -> RetrievalTrace:
 
     #We convert the question into an embedding
     query_vec = embed_texts([question])[0]
 
     #Connect to ChromaDB
     client = get_client()
-    collection = get_or_create_collection(client)
+    collection = get_or_create_collection(client,collection_name=collection_name)
 
     #Retrive the candidates
     results = vs_query(collection,query_vec,n_results=n_candidates)
@@ -49,9 +49,9 @@ def retrieve_with_trace(question: str, n_results:int=3, use_reranking: bool = Fa
 
 
 
-def retrieve(question: str,n_results: int = 3,use_reranking: bool = False,n_candidates: int = 20) -> list[RetrievedChunk]:
+def retrieve(question: str,n_results: int = 3,use_reranking: bool = False,n_candidates: int = 20, collection_name: str = COLLECTION_NAME) -> list[RetrievedChunk]:
     candidate_count = n_candidates if use_reranking else n_results
 
-    trace = retrieve_with_trace(question=question,n_results=n_results,use_reranking=use_reranking,n_candidates=candidate_count)
+    trace = retrieve_with_trace(question=question,n_results=n_results,use_reranking=use_reranking,n_candidates=candidate_count,collection_name=collection_name)
 
     return trace.final_chunks

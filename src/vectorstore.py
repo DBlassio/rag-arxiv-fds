@@ -11,9 +11,9 @@ def get_client() -> chromadb.ClientAPI:
     return chromadb.PersistentClient(path=CHROMA_PATH)
 
 # We create a collection with HNSW index and cosine similarity.
-def get_or_create_collection(client: chromadb.ClientAPI):
+def get_or_create_collection(client: chromadb.ClientAPI,collection_name: str = COLLECTION_NAME):
     return client.get_or_create_collection(
-        name=COLLECTION_NAME,
+        name=collection_name,
         configuration={"hnsw": {"space": "cosine"}})
 
 
@@ -35,8 +35,8 @@ def make_chunk_id(chunk) -> str:
     return f"{safe_id}_{chunk.metadata['chunk_index']}"
 
 #Just a function to reset the collection.
-def reset_collection(client) -> None:
+def reset_collection(client, collection_name: str = COLLECTION_NAME) -> None:
     try:
-        client.delete_collection(COLLECTION_NAME)
+        client.delete_collection(collection_name)
     except Exception:
         pass
