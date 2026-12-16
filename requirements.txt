@@ -13,3 +13,4 @@ FlagEmbedding
 fastapi
 uvicorn[standard]
 boto3
+rank-bm25
