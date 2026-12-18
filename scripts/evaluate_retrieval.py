@@ -11,8 +11,16 @@ Compares:
 import csv
 import json
 from pathlib import Path
+import sys 
+
+#Config
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from src.retrieval import retrieve_with_trace
 from src.retrieval_metrics import calculate_ranking_metrics
+from src.vectorstore import get_client
 
 #Paths
 EVAL_PATH = Path("eval/eval_set_v2.json")
@@ -21,6 +29,9 @@ OUTPUT_PATH = Path("eval/retrieval_results_v2.csv")
 #Config
 N_RESULTS = 3
 N_CANDIDATES = 20
+
+# Evaluation configuration
+EVALUATION_COLLECTION = "arxiv_abstracts_title_abstract"
 
 METRIC_NAMES = ["recall_at_k","hit_rate_at_k","mrr_at_k",]
 
@@ -77,6 +88,13 @@ def main():
     print(f"Candidate pool: {N_CANDIDATES}")
     print(f"Final context size: {N_RESULTS}")
 
+    # Verify the collection used for evaluation
+    collection = get_client().get_collection(EVALUATION_COLLECTION)
+
+    print("\n========== EVALUATION CONFIGURATION ==========")
+    print("Collection:", collection.name)
+    print("Indexed chunks:", collection.count())
+
     results = []
 
     # We start to evaluate every question
@@ -94,7 +112,9 @@ def main():
 
         # We retrieve 20 candidates and rerank them
         # So this produce both the initial ranking and final top 3
-        trace = retrieve_with_trace(question=question, n_results=N_RESULTS, use_reranking=True, n_candidates=N_CANDIDATES)
+        trace = retrieve_with_trace(question=question, n_results=N_RESULTS, 
+                                    use_reranking=True, n_candidates=N_CANDIDATES,
+                                    collection_name=EVALUATION_COLLECTION)
 
         candidates = trace.candidates
 

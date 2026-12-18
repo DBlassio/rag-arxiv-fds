@@ -11,9 +11,9 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.hybrid_retrieval import HybridRetriever
+from src.hybrid_retrieval import HybridRetriever, COLLECTION_NAME as HYBRID_COLLECTION_NAME
 from src.retrieval_metrics import calculate_ranking_metrics
-
+from src.vectorstore import get_client
 
 #Paths
 EVAL_PATH = PROJECT_ROOT / "eval" / "eval_set_v2.json"
@@ -51,7 +51,22 @@ def main():
     eval_set = load_evaluation_set()
 
     # Initialize Hybrid Retriever once.
-    retriever = HybridRetriever(rrf_k=RRF_K)
+    retriever = HybridRetriever(collection_name=HYBRID_COLLECTION_NAME,rrf_k=RRF_K)
+
+    # Verify Dense and BM25 use the same collection
+    dense_collection = get_client().get_collection(HYBRID_COLLECTION_NAME)
+
+    dense_count = dense_collection.count()
+    bm25_count = len(retriever.bm25_retriever.records)
+
+    print("\n========== HYBRID CONFIGURATION ==========")
+    print("Collection:", HYBRID_COLLECTION_NAME)
+    print("Dense chunks:", dense_count)
+    print("BM25 chunks:", bm25_count)
+    print("RRF k:", RRF_K)
+
+    if dense_count != bm25_count:
+        raise RuntimeError("Dense and BM25 are using different corpus sizes.")
 
     print("\n========== HYBRID RETRIEVAL EVALUATION ==========")
     print(f"Approved questions: {len(eval_set)}")
